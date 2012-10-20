@@ -1,4 +1,6 @@
- 前準備
+#php
+
+前準備
 
     % brew install libxml2
     % brew link libxml2
