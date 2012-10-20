@@ -1,4 +1,3 @@
-# firefox
 
 ## add-ons
 

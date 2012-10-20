@@ -1,4 +1,3 @@
-# chrome
 
 ## extensions
 
