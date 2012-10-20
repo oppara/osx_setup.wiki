@@ -35,22 +35,6 @@
     % brew install  re2c
 
 
-## PostgreSQL
-
-    % brew install postgresql
-
-    # init
-    % initdb /usr/local/var/postgres -E utf8
-
-    # start
-    % pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start
-
-    # stop
-    % pg_ctl -D /usr/local/var/postgres stop -s -m fast
-
-http://nextmarvel.net/blog/2011/09/brew-install-postgresql-on-os-x-lion/
-
-
 ## MySQL
 
     % brew install --with-blackhole-storage-engine --with-archive-storage-engine mysql
