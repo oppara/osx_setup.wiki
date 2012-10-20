@@ -2,12 +2,9 @@
 
 * Xcode
 * Command Line Tools for Xcode
-** Xcode Preferences -> Downloads Command Line Tools の Install ボタンをクリック
-
+  * Xcode Preferences -> Downloads Command Line Tools の Install ボタンをクリック
 * osx-gcc-installer (Xcodeが不要な場合)
-** https://github.com/kennethreitz/osx-gcc-installer/downloads
-
-
+  * https://github.com/kennethreitz/osx-gcc-installer/downloads
 * [[homebrew]]
 * [[perl]]
 * [[php]]
