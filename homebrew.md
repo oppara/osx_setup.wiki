@@ -29,10 +29,10 @@
     % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/vim.rb --with-features=huge --enable-interp=python,python3,ruby
     % brew install git-now
     % brew install imagemagick
-    % brew install libvpx libjpeg icu4c libmcrypt libpng freetype
+    % brew install libvpx icu4c libmcrypt
     % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/t1lib.rb
     % brew install autoconf
-    % brew install  re2c
+    % brew install re2c
 
 
 ## MySQL
