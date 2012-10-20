@@ -10,5 +10,5 @@
 * [[php]]
 * [[ruby]]
 * [[node]]
-* [[postgrewql]]
+* [[postgresql]]
 * [[mysql]]
