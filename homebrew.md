@@ -24,13 +24,13 @@
     % brew install jsl
     % brew install libxml2
     % brew link libxml2
-    % brew install https://raw.github.com/gist/2393251/5172d558f729198cdb1372f2e05ee33c9ba734dc/Screen.rb
-    % brew install https://raw.github.com/gist/2580124/2a8c279518d86644fcf143235123a09230864eae/cmigemo.rb
-    % brew install https://raw.github.com/gist/2586314/000a9370136f364b77ed193a341ebcc2af81297a/vim.rb --with-features=huge --enable-interp=python,python3,ruby
+    % brew installhttps://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/screen.rb
+    % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/cmigemo.rb
+    % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/vim.rb --with-features=huge --enable-interp=python,python3,ruby
     % brew install git-now
     % brew install imagemagick
     % brew install libvpx libjpeg icu4c libmcrypt libpng freetype
-    % brew install https://raw.github.com/gist/2694262/a786ebe90773fcda5a7c4e43c1d6a7005f7bbbe6/t1lib.rb
+    % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/t1lib.rb
     % brew install autoconf
     % brew install  re2c
 

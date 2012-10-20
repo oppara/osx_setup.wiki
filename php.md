@@ -1,17 +1,5 @@
 #php
 
-前準備
-
-    % brew install libxml2
-    % brew link libxml2
-    % brew install imagemagick
-    % brew install libvpx libjpeg icu4c libmcrypt libpng freetype
-    % brew install https://raw.github.com/gist/2694262/a786ebe90773fcda5a7c4e43c1d6a7005f7bbbe6/t1lib.rb
-    % brew install autoconf
-    % brew install re2c
-    % brew install postgresql
-    % brew install --with-blackhole-storage-engine --with-archive-storage-engine mysql
-
 ## php4.4.9
 
 iconv周りの修正
