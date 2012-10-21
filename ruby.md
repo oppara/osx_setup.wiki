@@ -29,4 +29,14 @@ install ruby
     % ruby -v
 
 
+## bundler
+
+    % brew install rbenv-bundler
+
+    % rbenv global 1.9.3-p194 # gemをインストールするバージョンを指定
+    % gem install bundler
+    % rbenv rehash
+
 ## gem
+
+    % gem install pit
