@@ -27,6 +27,7 @@
 * [AppFresh](http://metaquark.de/appfresh/mac)
 * [Carbon Copy Cloner](http://www.bombich.com/)
 * [CheatSheet](http://www.cheatsheetapp.com/CheatSheet/)
+* [Lingon](http://lingon.en.softonic.com/mac)
 * [Mountain Tweaks](http://tweaksapp.com/app/mountain-tweaks/)
 * [OnyX](http://www.titanium.free.fr/download.php)
 * [Plain Cloud](http://cookingrobot.de/plaincloud/)
