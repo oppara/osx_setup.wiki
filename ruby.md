@@ -9,9 +9,8 @@ install
     % brew install rbenv
     % brew install ruby-build
 
-add path
+~/.zshenv or ~/.bash_profile 
 ```shellscript
-## rbenv
 if test -x /usr/local/bin/rbenv; then
     eval "$(rbenv init -)"
     test -d "$HOME/.rbenv/bin" && PATH=$HOME/.rbenv/bin:$PATH
@@ -28,5 +27,6 @@ install ruby
     % rbenv global 1.9.3-p194
     % rbenv rehash
     % ruby -v
+
 
 ## gem
