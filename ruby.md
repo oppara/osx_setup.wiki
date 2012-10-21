@@ -1,0 +1,32 @@
+# ruby
+
+## rbenv
+
+https://github.com/sstephenson/rbenv
+
+install
+
+    % brew install rbenv
+    % brew install ruby-build
+
+add path
+```shellscript
+## rbenv
+if test -x /usr/local/bin/rbenv; then
+    eval "$(rbenv init -)"
+    test -d "$HOME/.rbenv/bin" && PATH=$HOME/.rbenv/bin:$PATH
+fi
+```
+
+list all available versions
+
+    % rbenv install -l
+
+install ruby
+
+    % CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-iconv-dir=/usr" rbenv install 1.9.3-p194
+    % rbenv global 1.9.3-p194
+    % rbenv rehash
+    % ruby -v
+
+## gem
