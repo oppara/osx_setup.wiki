@@ -45,6 +45,7 @@
 
 * [Adapter](http://www.macroplant.com/adapter/)
 * [ImageOptim](http://imageoptim.com/)
+* [Img2icns](http://www.img2icnsapp.com/)
 * [Mirage](http://macthemes.net/forum/viewtopic.php?id=16802835)
 * [Skitch](http://itunes.apple.com/us/app/skitch/id425955336)
 * [SnapNDrag](http://www.yellowmug.com/snapndrag/)
