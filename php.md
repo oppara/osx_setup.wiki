@@ -65,3 +65,5 @@ index ca53ebb..5a97b84 100644
 
     % cd /path/to/pear/PHP/CodeSniffer/Standards
     % sudo git clone https://github.com/klaussilveira/phpcs-psr PSR
+	
+	% install phpunit/PHPUnit_SkeletonGenerator
