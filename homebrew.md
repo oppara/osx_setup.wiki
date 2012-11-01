@@ -33,5 +33,6 @@
     % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/t1lib.rb
     % brew install autoconf
     % brew install re2c
+    % brew install jq
 
 
