@@ -40,3 +40,4 @@ install ruby
 ## gem
 
     % gem install pit
+    % gem install git-issue
