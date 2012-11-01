@@ -67,6 +67,7 @@
 * [mi](http://www.mimikaki.net/)
 * [SpeedyFox](http://www.crystalidea.com/speedyfox)
 * [TextMate](https://github.com/textmate/textmate/downloads)
+* [Wireshark](http://www.wireshark.org/download.html)
 * [XVim](https://github.com/JugglerShu/XVim)
 
 
