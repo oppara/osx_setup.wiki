@@ -67,3 +67,9 @@ index ca53ebb..5a97b84 100644
     % sudo git clone https://github.com/klaussilveira/phpcs-psr PSR
 	
 	% install phpunit/PHPUnit_SkeletonGenerator
+
+## vim
+
+関数辞書の書き出し
+
+    % php -r '$f=get_defined_functions();echo join("\n",$f["internal"]);' | sort > php.dict
