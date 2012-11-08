@@ -8,6 +8,7 @@
     % ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"
 
 Formula のアップデート
+
     % brew install --with-pcre git
     % brew update
 
