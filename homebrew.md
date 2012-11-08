@@ -7,11 +7,14 @@
 
     % ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"
 
+Formula のアップデート
+    % brew install --with-pcre git
+    % brew update
+
 ## Formula
 
     % brew install --universal gettext
     % brew install readline
-    % brew install --with-pcre git
     % brew install --disable-etcdir zsh
         # /ect/shellsに/usr/local/bin/zshを追加
     % chsh -s /usr/local/bin/zsh
@@ -35,5 +38,4 @@
     % brew install re2c
     % brew install jq
     % brew install tig
-
 
