@@ -39,4 +39,5 @@ Formula のアップデート
     % brew install re2c
     % brew install jq
     % brew install tig
+    % brew install memcached
 
