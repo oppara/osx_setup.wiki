@@ -7,6 +7,7 @@
 * [[Firefox]]
 * [[Chrome]]
 * [Highlight](http://krugazor.free.fr/software/highlight/)
+* [iClouDrive](http://www.zibity.com/icloudrive)
 * [KeyCastr](https://github.com/sdeken/keycastr)
 * [LibreOffice](http://ja.libreoffice.org/)
 * [Nocturne](http://www.blacktree.com/)
