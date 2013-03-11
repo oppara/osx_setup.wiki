@@ -28,10 +28,11 @@ Formula のアップデート
     % brew install jsl
     % brew install libxml2
     % brew link libxml2
-    % brew installhttps://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/screen.rb
+    % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/screen.rb
     % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/cmigemo.rb
     % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/vim.rb --with-features=huge --enable-interp=python,python3,ruby
-    % brew install git-now
+    % brew install --zsh-completion git-now
+    % brew install the_silver_searcher
     % brew install imagemagick
     % brew install libvpx icu4c libmcrypt
     % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/t1lib.rb
