@@ -23,15 +23,18 @@ Formula のアップデート
     % brew install --wrap-pbcopy-and-pbpaste --wrap-launchctl reattach-to-user-namespace
     % brew install wget
     % brew install lv
+    % brew install xz
     % brew install hg
     % brew install mercurial
     % brew install jsl
     % brew install libxml2
     % brew link libxml2
     % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/screen.rb
-    % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/cmigemo.rb
+    % brew install cmigemo
     % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/vim.rb --with-features=huge --enable-interp=python,python3,ruby
     % brew install --zsh-completion git-now
+    % brew install git-ftp
+    % brew install hub
     % brew install the_silver_searcher
     % brew install imagemagick
     % brew install libvpx icu4c libmcrypt
@@ -41,4 +44,5 @@ Formula のアップデート
     % brew install jq
     % brew install tig
     % brew install memcached
+    % brew install nkf
 
