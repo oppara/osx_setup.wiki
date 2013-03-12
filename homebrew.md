@@ -19,6 +19,7 @@ Formula のアップデート
     % brew install --disable-etcdir zsh
         # /ect/shellsに/usr/local/bin/zshを追加
     % chsh -s /usr/local/bin/zsh
+    % brew install zsh-completions 
     % brew install tmux
     % brew install --wrap-pbcopy-and-pbpaste --wrap-launchctl reattach-to-user-namespace
     % brew install wget
