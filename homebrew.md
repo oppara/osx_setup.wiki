@@ -47,3 +47,8 @@ Formula のアップデート
     % brew install memcached
     % brew install nkf
 
+## GCC
+    % brew tap homebrew/versions 
+    % brew install gcc48
+    % gcc -dumpversion 
+    
