@@ -45,6 +45,18 @@ index ca53ebb..5a97b84 100644
 
     CFLAGS="-arch x86_64" CCFLAGS="-arch x86_64" CXXFLAGS="-arch x86_64" LDFLAGS="-arch x86_64" ./configure --prefix=~/usr  --with-libiconv-prefix=/usr  --without-emacs
 
+## xdebug
+
+設定 php.ini
+    zend_extension="/usr/local/php/xdebug.so"
+    ; ; debug結果をファイルに書き込む
+    ; xdebug.profiler_enable=1
+    ; ; より詳細にdebugしたい場合 xdebug.profiler_enableかどちから
+    ; xdebug.profiler_enable_trigger=1
+    ; ; 結果のファイルの保存先 (default:tmp)
+    ; xdebug.profiler_output_dir=/tmp
+
+
 ## 5系のpear
 
     % sudo pear config-set auto_discover 1
@@ -68,8 +80,18 @@ index ca53ebb..5a97b84 100644
 	
     % sudo pear  install phpunit/PHPUnit_SkeletonGenerator
 
+## 5系のpecl
+
     % sudo pecl install apc
-                                                                                                                          
+
+設定 php.ini
+    extension=apc.so
+    apc.enabled=1
+    apc.shm_size=128M
+    apc.ttl=7200
+    apc.user_ttl=7200
+    apc.enable_cli=1
+                                                                                       
 ## vim
 
 関数辞書の書き出し
