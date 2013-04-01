@@ -48,14 +48,15 @@ index ca53ebb..5a97b84 100644
 ## xdebug
 
 設定 php.ini
-    zend_extension="/usr/local/php/xdebug.so"
-    ; ; debug結果をファイルに書き込む
-    ; xdebug.profiler_enable=1
-    ; ; より詳細にdebugしたい場合 xdebug.profiler_enableかどちから
-    ; xdebug.profiler_enable_trigger=1
-    ; ; 結果のファイルの保存先 (default:tmp)
-    ; xdebug.profiler_output_dir=/tmp
-
+```ini
+zend_extension="/usr/local/php/xdebug.so"
+; ; debug結果をファイルに書き込む
+; xdebug.profiler_enable=1
+; ; より詳細にdebugしたい場合 xdebug.profiler_enableかどちから
+; xdebug.profiler_enable_trigger=1
+; ; 結果のファイルの保存先 (default:tmp)
+; xdebug.profiler_output_dir=/tmp
+```
 
 ## 5系のpear
 
@@ -85,13 +86,15 @@ index ca53ebb..5a97b84 100644
     % sudo pecl install apc
 
 設定 php.ini
-    extension=apc.so
-    apc.enabled=1
-    apc.shm_size=128M
-    apc.ttl=7200
-    apc.user_ttl=7200
-    apc.enable_cli=1
-                                                                                       
+```ini
+extension=apc.so
+apc.enabled=1
+apc.shm_size=128M
+apc.ttl=7200
+apc.user_ttl=7200
+apc.enable_cli=1
+```
+                                                                                     
 ## vim
 
 関数辞書の書き出し
