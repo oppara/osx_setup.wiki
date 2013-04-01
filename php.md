@@ -68,6 +68,8 @@ index ca53ebb..5a97b84 100644
 	
     % sudo pear  install phpunit/PHPUnit_SkeletonGenerator
 
+    % sudo pecl install apc
+                                                                                                                          
 ## vim
 
 関数辞書の書き出し
