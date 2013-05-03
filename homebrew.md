@@ -50,13 +50,9 @@ Formula のアップデート
     % brew install memcached
     % brew install nkf
 
-    % git clone git://git.savannah.gnu.org/screen.git
-    % cd screen/src
-    % ./autogen.sh
-    % ./configure --prefix=/opt/Cellar/screen/4.1.0  --enable-colors256 --enable-use-locale
-    % make
-    % make install
-    % brew link screen
+    % brew tap homebrew/dupes 
+    % export CC=gcc
+    % brew install --HEAD -f --use-llvm screen 
 
 ## GCC
     % brew tap homebrew/versions 
