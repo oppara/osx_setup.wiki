@@ -7,24 +7,32 @@
 
     % ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"
 
+## Formula
+
 Formula のアップデート
 
     % brew install --with-pcre git
     % brew update
 
-## Formula
 
-    % brew install --universal gettext
-    % brew install readline
-    % brew install --disable-etcdir zsh
+[mac の zsh で日本語の濁点・半濁点付き仮名を正常に補完できる様にする](http://blog.asial.co.jp/1043)
+
+    % brew tap waltarix/customs
+    % brew install --disable-etcdir waltarix/customs/zsh
         # /ect/shellsに/usr/local/bin/zshを追加
     % chsh -s /usr/local/bin/zsh
-    % brew install zsh-completions 
-    % brew install tmux
+    % brew install waltarix/customs/tmux
+
+　
+
     % brew install --wrap-pbcopy-and-pbpaste --wrap-launchctl reattach-to-user-namespace
+    % brew install zsh-completions 
+    % brew install --universal gettext
+    % brew install readline
     % brew install wget
     % brew install lv
     % brew install xz
+    % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/vim.rb --with-features=huge --enable-interp=python,python3,ruby
     % brew install hg
     % brew install mercurial
     % brew install jsl
@@ -32,7 +40,6 @@ Formula のアップデート
     % brew link libxml2
     % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/screen.rb
     % brew install cmigemo
-    % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/vim.rb --with-features=huge --enable-interp=python,python3,ruby
     % brew install --zsh-completion git-now
     % brew install git-ftp
     % brew install hub
