@@ -27,12 +27,12 @@ Formula のアップデート
 
     % brew install --wrap-pbcopy-and-pbpaste --wrap-launchctl reattach-to-user-namespace
     % brew install zsh-completions 
+    % brew install vim
     % brew install --universal gettext
     % brew install readline
     % brew install wget
     % brew install lv
     % brew install xz
-    % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/vim.rb --with-features=huge --enable-interp=python,python3,ruby
     % brew install hg
     % brew install mercurial
     % brew install jsl
