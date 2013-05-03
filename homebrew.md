@@ -23,8 +23,6 @@ Formula のアップデート
     % chsh -s /usr/local/bin/zsh
     % brew install waltarix/customs/tmux
 
-　
-
     % brew install --wrap-pbcopy-and-pbpaste --wrap-launchctl reattach-to-user-namespace
     % brew install zsh-completions 
     % brew install vim
@@ -38,7 +36,6 @@ Formula のアップデート
     % brew install jsl
     % brew install libxml2
     % brew link libxml2
-    % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/screen.rb
     % brew install cmigemo
     % brew install --zsh-completion git-now
     % brew install git-ftp
@@ -46,13 +43,16 @@ Formula のアップデート
     % brew install the_silver_searcher
     % brew install imagemagick
     % brew install libvpx icu4c libmcrypt
-    % brew install https://raw.github.com/oppara/osx_setup/master/homebrew/Library/Formula/t1lib.rb
     % brew install autoconf
     % brew install re2c
     % brew install jq
     % brew install tig
     % brew install memcached
     % brew install nkf
+
+    % brew tap homebrew/dupes
+    % export CC=gcc
+    % brew install --HEAD -f --use-llvm homebrew/dupes/screen
 
 ## GCC
     % brew tap homebrew/versions 
