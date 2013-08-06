@@ -77,5 +77,6 @@ Formula のアップデート
 
 
 または、
+
     % sudo ln -s /usr/bin/g++ /usr/bin/g++-4.2
     % sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2
