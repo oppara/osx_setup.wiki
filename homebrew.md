@@ -31,6 +31,7 @@ Formula のアップデート
     % brew install wget
     % brew install lv
     % brew install xz
+    % brew install svn
     % brew install hg
     % brew install mercurial
     % brew install jsl
