@@ -67,3 +67,11 @@ Formula のアップデート
 4.2に戻す場合は以下にある。
 
 /usr/llvm-gcc-4.2/bin
+
+元の設定は以下
+
+    % ls -l  /usr/bin/g++
+    lrwxr-xr-x  1 root  wheel  12  8  6 16:08 /usr/bin/g++ -> llvm-g++-4.2
+    % ls -l /usr/bin/gcc
+    lrwxr-xr-x  1 root  wheel  12  8  6 16:08 /usr/bin/gcc -> llvm-gcc-4.2
+    
