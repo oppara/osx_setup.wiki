@@ -59,3 +59,11 @@ Formula のアップデート
     % brew install gcc48
     % gcc -dumpversion 
     
+以下でgcc/g++のシンボリックリンクを変更する。
+
+    % sudo ln -sf /usr/local/bin/gcc-4.7 /usr/bin/gcc
+    % sudo ln -sf /usr/local/bin/g++-4.7 /usr/bin/g++
+
+4.2に戻す場合は以下にある。
+
+/usr/llvm-gcc-4.2/bin
