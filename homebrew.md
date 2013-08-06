@@ -74,4 +74,8 @@ Formula のアップデート
     lrwxr-xr-x  1 root  wheel  12  8  6 16:08 /usr/bin/g++ -> llvm-g++-4.2
     % ls -l /usr/bin/gcc
     lrwxr-xr-x  1 root  wheel  12  8  6 16:08 /usr/bin/gcc -> llvm-gcc-4.2
-    
+
+
+または、
+    % sudo ln -s /usr/bin/g++ /usr/bin/g++-4.2
+    % sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2
