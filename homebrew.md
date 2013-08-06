@@ -76,7 +76,11 @@ Formula のアップデート
     lrwxr-xr-x  1 root  wheel  12  8  6 16:08 /usr/bin/gcc -> llvm-gcc-4.2
 
 
-または、
+## ncurses のインストールではまる
+
+    configure: error: C++ preprocessor "/lib/cpp" fails sanity check
+
+以下で対応
 
     % sudo ln -s /usr/bin/g++ /usr/bin/g++-4.2
     % sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2
