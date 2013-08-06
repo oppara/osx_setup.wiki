@@ -33,7 +33,6 @@ Formula のアップデート
     % brew install xz
     % brew install svn
     % brew install hg
-    % brew install mercurial
     % brew install jsl
     % brew install libxml2
     % brew link libxml2
