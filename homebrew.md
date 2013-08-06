@@ -35,7 +35,6 @@ Formula のアップデート
     % brew install hg
     % brew install jsl
     % brew install libxml2
-    % brew link libxml2
     % brew install cmigemo
     % brew install git-ftp
     % brew install hub
