@@ -37,7 +37,6 @@ Formula のアップデート
     % brew install libxml2
     % brew link libxml2
     % brew install cmigemo
-    % brew install --zsh-completion git-now
     % brew install git-ftp
     % brew install hub
     % brew install the_silver_searcher
@@ -84,3 +83,7 @@ Formula のアップデート
 
     % sudo ln -s /usr/bin/g++ /usr/bin/g++-4.2
     % sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2
+
+## git-now
+
+[gist](https://gist.github.com/oppara/6120377)
