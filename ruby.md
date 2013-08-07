@@ -25,7 +25,7 @@ install ruby
 
     % brew install openssl
     % CONFIGURE_OPTS="--with-openssl-dir=/usr/local --with-readline-dir=/usr/local --with-iconv-dir=/usr" rbenv install 2.0.0-p247
-    % rbenv global 1.9.3-p194
+    % rbenv global 2.0.0-p247
     % rbenv rehash
     % ruby -v
 
