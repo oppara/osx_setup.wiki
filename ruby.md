@@ -23,7 +23,8 @@ list all available versions
 
 install ruby
 
-    % CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-iconv-dir=/usr" rbenv install 1.9.3-p194
+    % brew install openssl
+    % CONFIGURE_OPTS="--with-openssl-dir=/usr/local --with-readline-dir=/usr/local --with-iconv-dir=/usr" rbenv install 2.0.0-p247
     % rbenv global 1.9.3-p194
     % rbenv rehash
     % ruby -v
