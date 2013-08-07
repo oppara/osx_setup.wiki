@@ -4,3 +4,7 @@ https://github.com/tokuhirom/plenv
 
     % brew install plenv 
     % brew install perl-build
+
+To enable shims add to your profile:
+
+  if which plenv > /dev/null; then eval "$(plenv init -)"; fi
