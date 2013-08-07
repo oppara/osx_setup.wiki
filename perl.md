@@ -12,3 +12,7 @@ To enable shims add to your profile:
 list all available versions
 
     % plenv install -l
+
+install perl
+
+    % plenv install 5.18.0
