@@ -34,7 +34,7 @@ install ruby
 
     % brew install rbenv-bundler
 
-    % rbenv global 1.9.3-p194 # gemをインストールするバージョンを指定
+    % rbenv global 2.0.0-p247       # gemをインストールするバージョンを指定
     % gem install bundler
     % rbenv rehash
 
