@@ -16,3 +16,5 @@ list all available versions
 install perl
 
     % plenv install 5.18.0
+    % plenv global 5.18.0
+    % plenv rehash
