@@ -2,7 +2,7 @@
 
 install
 
-    % brew install --with-blackhole-storage-engine --with-archive-storage-engine mysql
+    % brew install --enable-memcached --with-blackhole-storage-engine --with-archive-storage-engine mysql
 
 init
 
@@ -16,5 +16,4 @@ start
 stop
 
     % mysql.server stop
-
 
