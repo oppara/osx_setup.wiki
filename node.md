@@ -24,6 +24,13 @@ install node
     % nodenv global 0.10.12
     % nodenv rehash
 
+## homebrew
+
+install
+
+    % brew install node
+
+/usr/local/share/npm/bin をパスに追加しておく
 
 ## npm
 
