@@ -1,5 +1,4 @@
 
-
 http://nodejs.org/
 
 ## nodenv
@@ -8,6 +7,14 @@ https://github.com/OiNutter/nodenv
 install
 
     % git clone https://github.com/OiNutter/nodenv.git ~/.nodenv
+
+~/.zshenv or ~/.bash_profile
+
+    if test -d "/Users/oohara/.nodenv/bin"; then
+        export PATH=$HOME/.nodenv/bin:$PATH
+        eval "$(nodenv init -)"
+     fi
+
 
 
 install
