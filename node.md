@@ -1,6 +1,14 @@
-# node
+
 
 http://nodejs.org/
+
+## nodenv
+https://github.com/OiNutter/nodenv
+
+install
+
+    % git clone https://github.com/OiNutter/nodenv.git ~/.nodenv
+
 
 install
 
