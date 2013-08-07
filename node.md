@@ -34,6 +34,4 @@ install
 
 ## npm
 
-    % npm install -g coffee-script
-    % npm install -g recess connect uglify-js jshint
-    % npm install -g mocha
+    % npm install -g grunt-cli
