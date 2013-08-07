@@ -1,0 +1,1 @@
+(http://pqrs.org/macosx/keyremap4macbook/index.html.ja)
