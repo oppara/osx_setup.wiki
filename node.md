@@ -20,8 +20,8 @@ install
 
 install node
 
-    % nodenv install 0.10.15
-    % nodenv global 0.10.15
+    % nodenv install 0.10.12
+    % nodenv global 0.10.12
     % nodenv rehash
 
 
