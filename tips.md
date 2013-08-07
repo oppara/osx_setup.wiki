@@ -1,3 +1,7 @@
+## hostnameを変える
+
+    % scutil --set HostName oohara-macbook
+
 ## Mailの添付ファイルプレビューをOFFにする
 
     % defaults write com.apple.mail DisableInlineAttachmentViewing -bool yes
