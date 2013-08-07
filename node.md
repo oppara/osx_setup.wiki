@@ -18,11 +18,12 @@ install
 
 
 
-install
+install node
 
-    % brew install node
+    % nodenv install 0.11.1
+    % nodenv global 0.11.1
+    % nodenv rehash
 
-/usr/local/share/npm/bin をパスに追加しておく
 
 ## npm
 
