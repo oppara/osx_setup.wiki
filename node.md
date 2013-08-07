@@ -7,6 +7,7 @@ http://nodejs.org/
 install
 
     % git clone https://github.com/OiNutter/nodenv.git ~/.nodenv
+    % git clone git://github.com/OiNutter/node-build.git ~/.nodenv/plugins/node-build
 
 ~/.zshenv or ~/.bash_profile
 
