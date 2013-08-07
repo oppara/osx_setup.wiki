@@ -9,6 +9,7 @@
 * [OneTab](https://chrome.google.com/webstore/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall)
 * [Pendule](https://chrome.google.com/webstore/detail/pendule/gbkffbkamcejhkcaocmkdeiiccpmjfdi)
 * [Pinboard Plus](https://chrome.google.com/webstore/detail/pinboard-plus/mphdppdgoagghpmmhodmfajjlloijnbd)
+* [SPDY indicator](https://chrome.google.com/webstore/detail/spdy-indicator/mpbpobfflnpcgagjijhmgnchggcjblin)
 * [SpellBook](https://chrome.google.com/webstore/detail/spellbook-execute-bookmar/ihckioenbbjedpocnnennnehjaacojil)
 * [Translate selection](https://chrome.google.com/webstore/detail/translate-selection/goanabmlmgfinmjohhepcpffcnkeobjm)
 * [Unburner](https://chrome.google.com/webstore/detail/unburner/nffehaffffkpgiloohpklpanbfhnkocb)
