@@ -29,6 +29,7 @@
 * [Carbon Copy Cloner](http://www.bombich.com/)
 * [CheatSheet](http://www.cheatsheetapp.com/CheatSheet/)
 * [copypath](http://code.google.com/p/copypath/)
+* [KeyRemap4MacBook](http://pqrs.org/macosx/keyremap4macbook/index.html.ja)
 * [Lingon](http://lingon.en.softonic.com/mac)
 * [Mountain Tweaks](http://tweaksapp.com/app/mountain-tweaks/)
 * [OnyX](http://www.titanium.free.fr/download.php)
@@ -78,7 +79,6 @@
 ## preference panes
 
 * [Perian](http://perian.org/)
-* [KeyRemap4MacBook](http://pqrs.org/macosx/keyremap4macbook/index.html.ja)
 * [AppTrap](http://onnati.net/apptrap/)
 * [Flip4Mac](http://www.telestream.net/update-check/wmv/wmv-update-player.htm?icid=overview-f4m-update)
 * [Hosts](https://github.com/specialunderwear/Hosts.prefpane)
