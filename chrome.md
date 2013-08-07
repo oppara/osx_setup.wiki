@@ -1,9 +1,18 @@
 # chrome
 ## extensions
 
-* [ColorZilla](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp)
+* [ColorZilla](https://chrome.google.com/webstore/detail/colorzilla/)
 * [Dev HTTP Client](https://chrome.google.com/webstore/detail/dev-http-client/aejoelaoggembcahagimdiliamlcdmfm)
 * [Evernote Web Clipper](https://chrome.google.com/webstore/detail/evernote-web-clipper/pioclpoplcdbaefihamjohnefbikjilc)
+* [Image Properties Context Menu](https://chrome.google.com/webstore/detail/image-properties-context/khagclindddokccfbmfmckaflngbmpon)
+* [Instapaper](https://chrome.google.com/webstore/detail/instapaper/pjalnmnmioafeenidfbjkghaglaenjbp)
+* [OneTab](https://chrome.google.com/webstore/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall)
+* [Pendule](https://chrome.google.com/webstore/detail/pendule/gbkffbkamcejhkcaocmkdeiiccpmjfdi)
+* [Pinboard Plus](https://chrome.google.com/webstore/detail/pinboard-plus/mphdppdgoagghpmmhodmfajjlloijnbd)
+* [SpellBook](https://chrome.google.com/webstore/detail/spellbook-execute-bookmar/ihckioenbbjedpocnnennnehjaacojil)
+* [Translate selection](https://chrome.google.com/webstore/detail/translate-selection/goanabmlmgfinmjohhepcpffcnkeobjm)
+
+
 * [Github]()
 
 * [BuiltWith Technology Profiler](https://chrome.google.com/webstore/detail/dapjbgnjinbpoindlpdmhochffioedbn?utm_source=chrome-ntp-icon)
@@ -27,5 +36,4 @@
 * [Web Developer](https://chrome.google.com/webstore/detail/bfbameneiokkgbdmiekhjnmfkcnldhhm?utm_source=chrome-ntp-icon)
 * [YSlow](https://chrome.google.com/webstore/detail/ninejjcohidippngpapiilnmkgllmakh?utm_source=chrome-ntp-icon)
 * [お天気予報](https://chrome.google.com/webstore/detail/gjhgodklmocodkjhinfcdfmapkkdahjj)
-
 
