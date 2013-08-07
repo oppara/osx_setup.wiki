@@ -1,4 +1,4 @@
-# chrome
+
 ## extensions
 
 * [ColorZilla](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp)
