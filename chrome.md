@@ -1,7 +1,7 @@
 # chrome
 ## extensions
 
-* [ColorZilla](https://chrome.google.com/webstore/detail/colorzilla/)
+* [ColorZilla](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp)
 * [Dev HTTP Client](https://chrome.google.com/webstore/detail/dev-http-client/aejoelaoggembcahagimdiliamlcdmfm)
 * [Evernote Web Clipper](https://chrome.google.com/webstore/detail/evernote-web-clipper/pioclpoplcdbaefihamjohnefbikjilc)
 * [Image Properties Context Menu](https://chrome.google.com/webstore/detail/image-properties-context/khagclindddokccfbmfmckaflngbmpon)
@@ -36,4 +36,3 @@
 * [Web Developer](https://chrome.google.com/webstore/detail/bfbameneiokkgbdmiekhjnmfkcnldhhm?utm_source=chrome-ntp-icon)
 * [YSlow](https://chrome.google.com/webstore/detail/ninejjcohidippngpapiilnmkgllmakh?utm_source=chrome-ntp-icon)
 * [お天気予報](https://chrome.google.com/webstore/detail/gjhgodklmocodkjhinfcdfmapkkdahjj)
-
