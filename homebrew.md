@@ -47,12 +47,6 @@ Formula のアップデート
     % brew install tig
     % brew install memcached
     % brew install nkf
-    
-    % openssl version
-    % brew install openssl
-    % brew link openssl --force
-    % exec $SHELL -l
-    % openssl version
 
     % brew tap homebrew/dupes 
     % export CC=gcc
