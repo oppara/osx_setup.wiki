@@ -114,6 +114,6 @@ Onyx.app の「一般」システム環境設定パネルをインストール
 * [IP Widget](http://www.apple.com/downloads/dashboard/networking_security/ipwidget.html)
 
 
-## DEPRECATED
+## screen saver
 
 * [Flying Toasters Screen Saver](http://www.wurst-wasser.net/wiki/index.php/Software_Projects_Overview#Flying_Toasters_Screen_Saver)
