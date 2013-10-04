@@ -29,16 +29,11 @@ Formula のアップデート
     % brew install vim
     % brew install --universal gettext
     % brew install wget lv xz jq jsl hub
-    % brew install svn hg
-    % brew install libxml2 cmigemo
-    % brew install tig git-ftp
-    % brew install the_silver_searcher
-    % brew install imagemagick
-    % brew install libvpx icu4c libmcrypt
-    % brew install autoconf
-    % brew install re2c
+    % brew install svn hg tig git-ftp the_silver_searcher
+    % brew install libxml2 cmigemo re2c nkf
+    % brew install autoconf imagemagick libvpx icu4c libmcrypt
     % brew install memcached
-    % brew install nkf
+    % brew install --with-openssl mongo
 
     % brew tap homebrew/dupes 
     % export CC=gcc
