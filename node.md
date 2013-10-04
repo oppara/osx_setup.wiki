@@ -11,7 +11,7 @@ install
 
 ~/.zshenv or ~/.bash_profile
 
-    if test -d "/Users/oohara/.nodenv/bin"; then
+    if test -d "$HOME/.nodenv/bin"; then
         export PATH=$HOME/.nodenv/bin:$PATH
         eval "$(nodenv init -)"
      fi
