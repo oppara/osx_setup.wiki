@@ -19,32 +19,24 @@ Formula のアップデート
 
     % brew tap waltarix/customs
     % brew install --disable-etcdir waltarix/customs/zsh
-        # /ect/shellsに/usr/local/bin/zshを追加
+        # /etc/shellsに/usr/local/bin/zshを追加
     % chsh -s /usr/local/bin/zsh
     % brew install waltarix/customs/tmux
 
+    % brew install readline
     % brew install --wrap-pbcopy-and-pbpaste --wrap-launchctl reattach-to-user-namespace
     % brew install zsh-completions 
     % brew install vim
     % brew install --universal gettext
-    % brew install readline
-    % brew install wget
-    % brew install lv
-    % brew install xz
-    % brew install svn
-    % brew install hg
-    % brew install jsl
-    % brew install libxml2
-    % brew install cmigemo
-    % brew install git-ftp
-    % brew install hub
+    % brew install wget lv xz jq jsl hub
+    % brew install svn hg
+    % brew install libxml2 cmigemo
+    % brew install tig git-ftp
     % brew install the_silver_searcher
     % brew install imagemagick
     % brew install libvpx icu4c libmcrypt
     % brew install autoconf
     % brew install re2c
-    % brew install jq
-    % brew install tig
     % brew install memcached
     % brew install nkf
 
