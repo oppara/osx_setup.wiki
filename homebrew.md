@@ -33,6 +33,7 @@ Formula のアップデート
     % brew install libxml2 cmigemo re2c nkf
     % brew install autoconf imagemagick libvpx icu4c libmcrypt
     % brew install memcached
+    % brew install jpeg libpng freetype
     % brew install --with-openssl mongo
     % ln -sfv /usr/local/opt/mongodb/*.plist ~/Library/LaunchAgents
     % launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist
