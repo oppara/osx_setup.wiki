@@ -34,6 +34,8 @@ Formula のアップデート
     % brew install autoconf imagemagick libvpx icu4c libmcrypt
     % brew install memcached
     % brew install --with-openssl mongo
+    % ln -sfv /usr/local/opt/mongodb/*.plist ~/Library/LaunchAgents
+    % launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist
 
     % brew tap homebrew/dupes 
     % export CC=gcc
