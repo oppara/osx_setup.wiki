@@ -94,7 +94,7 @@ Mailを再起動
 # misc
 
     % cd /
-    % find . -name '.localized'|xargs rm
+    % sudo find . -name '.localized'|xargs sudo rm
 
 
 locateを有効化
