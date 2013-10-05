@@ -11,8 +11,8 @@
 
 Formula のアップデート
 
-    % brew install --with-pcre git
     % brew update
+    % brew install --with-pcre git
 
 
 [mac の zsh で日本語の濁点・半濁点付き仮名を正常に補完できる様にする](http://blog.asial.co.jp/1043)
