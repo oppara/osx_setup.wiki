@@ -23,10 +23,9 @@ Formula のアップデート
     % chsh -s /usr/local/bin/zsh
     % brew install waltarix/customs/tmux
 
-    % brew install readline
     % brew install --wrap-pbcopy-and-pbpaste --wrap-launchctl reattach-to-user-namespace
-    % brew install zsh-completions 
-    % brew install vim
+    % brew install readline
+    % brew install vim zsh-completions 
     % brew install --universal gettext
     % brew install wget lv xz jq jsl hub
     % brew install svn hg tig git-ftp the_silver_searcher
