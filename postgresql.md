@@ -31,7 +31,7 @@ or
 >     Is the server running locally and accepting  
 >     connections on Unix domain socket "/var/pgsql_socket/.s.PGSQL.5432"?
 
-## solution
+### solution
 
     % curl http://nextmarvel.net/blog/downloads/fixBrewLionPostgres.sh | sh
 
@@ -48,3 +48,13 @@ Then to load postgresql now:
 Or, if you don't want/need launchctl, you can just run:
 
     % pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start
+
+
+## 追加設定
+デフォルトのpsqlの設定を追加する
+
+    % sudo vi /path/to/postgresql.conf
+    以下を追加
+    unix_socket_directory = '/var/pgsql_socket/'
+
+    % sudo chmod 0777 /var/pgsql_socket/
