@@ -1,12 +1,10 @@
-
 ## rbenv
 
 https://github.com/sstephenson/rbenv
 
 install
 
-    % brew install rbenv
-    % brew install ruby-build
+    % brew install rbenv ruby-build
 
 ~/.zshenv or ~/.bash_profile 
 ```shellscript
