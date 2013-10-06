@@ -75,11 +75,8 @@ zend_extension="/usr/local/php/xdebug.so"
 
     % sudo pear channel-discover pear.cakephp.org
     % sudo pear install cakephp/CakePHP_CodeSniffer
-
-    % cd /path/to/pear/PHP/CodeSniffer/Standards
-    % sudo git clone https://github.com/klaussilveira/phpcs-psr PSR
 	
-    % sudo pear  install phpunit/PHPUnit_SkeletonGenerator
+    % sudo pear install phpunit/PHPUnit_SkeletonGenerator
 
 ## 5系のpecl
 
