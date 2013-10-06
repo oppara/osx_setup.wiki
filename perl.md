@@ -2,8 +2,7 @@
 
 https://github.com/tokuhirom/plenv
 
-    % brew install plenv 
-    % brew install perl-build
+    % brew install plenv perl-build 
 
 To enable shims add to your profile:
 
