@@ -81,22 +81,4 @@
 
 
 
-# Mail
-「添付ファイル自動インラインプレビュー機能」を無効にする
 
-    % defaults write com.apple.mail DisableInlineAttachmentViewing -boolean true
-
-Mailを再起動
-元にもどすには
-
-    % defaults delete com.apple.mail DisableInlineAttachmentViewing
-
-# misc
-
-    % cd /
-    % sudo find . -name '.localized'|xargs sudo rm
-
-
-locateを有効化
-
-    % sudo launchctl load -w /System/Library/LaunchDaemons/com.apple.locate.plist
