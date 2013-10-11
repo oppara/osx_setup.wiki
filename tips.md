@@ -2,6 +2,10 @@
 
     % scutil --set HostName oohara-macbook
 
+## QuickLookウィンドウ内のテキストを選択できるようにする
+
+    % defaults write com.apple.finder QLEnableTextSelection -bool TRUE; killall Finder
+
 ## Mailの添付ファイルプレビューをOFFにする
 
     % defaults write com.apple.mail DisableInlineAttachmentViewing -bool yes
