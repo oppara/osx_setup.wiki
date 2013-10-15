@@ -63,6 +63,9 @@ zend_extension="/usr/local/php/xdebug.so"
     % sudo pear config-set auto_discover 1
     % sudo pear install pear.phpunit.de/PHPUnit
 
+    % sudo pear channel-discover pear.phing.info
+    % sudo pear install --alldeps phing/phing
+
     % sudo pear install pear.piece-framework.com/stagehand_testrunner
 
     % sudo pear channel-discover pear.phpmd.org
