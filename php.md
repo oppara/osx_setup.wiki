@@ -60,25 +60,11 @@ zend_extension="/usr/local/php/xdebug.so"
 
 ## 5系のpear
 
-    % sudo pear config-set auto_discover 1
-    % sudo pear install pear.phpunit.de/PHPUnit
-
+    % sudo pear upgrade-all
     % sudo pear channel-discover pear.phing.info
     % sudo pear install --alldeps phing/phing
 
     % sudo pear install pear.piece-framework.com/stagehand_testrunner
-
-    % sudo pear channel-discover pear.phpmd.org
-    % sudo pear channel-discover pear.pdepend.org
-    % sudo pear install --alldeps phpmd/PHP_PMD
-
-    % sudo pear install pear.phpunit.de/phpcpd
-
-    % sudo pear install PHP_CodeSniffer
-
-    % sudo pear channel-discover pear.cakephp.org
-    % sudo pear install cakephp/CakePHP_CodeSniffer
-	
     % sudo pear install phpunit/PHPUnit_SkeletonGenerator
 
 ## 5系のpecl
