@@ -61,6 +61,7 @@ zend_extension="/usr/local/php/xdebug.so"
 ## 5系のpear
 
     % sudo pear upgrade-all
+    % sudo pear config-set auto_discover 1
     % sudo pear channel-discover pear.phing.info
     % sudo pear install --alldeps phing/phing
 
