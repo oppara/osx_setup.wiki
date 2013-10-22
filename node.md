@@ -34,4 +34,4 @@ install
 
 ## npm
 
-    % npm install -g grunt-cli
+    % npm install -g yo grunt-cli bower
