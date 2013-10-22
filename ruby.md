@@ -39,3 +39,4 @@ install ruby
 
     % gem install pit
     % gem install git-issue
+    % gem install compass
