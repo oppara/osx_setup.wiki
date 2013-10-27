@@ -6,7 +6,7 @@ https://github.com/tokuhirom/plenv
 
 To enable shims add to your profile:
 
-  if which plenv > /dev/null; then eval "$(plenv init -)"; fi
+    if which plenv > /dev/null; then eval "$(plenv init -)"; fi
 
 list all available versions
 
