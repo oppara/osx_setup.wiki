@@ -66,6 +66,9 @@ zend_extension="/usr/local/php/xdebug.so"
     % sudo pear install --alldeps phing/phing
 
     % sudo pear install pear.piece-framework.com/stagehand_testrunner
+    % sudo pear install phpunit/DbUnit
+    % sudo pear install phpunit/PHPUnit_Selenium
+    % sudo pear install phpunit/PHPUnit_Story
     % sudo pear install phpunit/PHPUnit_SkeletonGenerator
 
 ## 5系のpecl
