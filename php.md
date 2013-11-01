@@ -70,9 +70,23 @@ zend_extension="/usr/local/php/xdebug.so"
 
 ## 5系のpecl
 
-    % sudo pecl install xdebug
+    % sudo pecl install apc
+
+設定 php.ini
+```ini
+extension=apc.so
+apc.enabled=1
+apc.shm_size=128M
+apc.ttl=7200
+apc.user_ttl=7200
+apc.enable_cli=1
+
+```
+          
+or
 
 Zend OPcache
+
     % git clone https://github.com/zendtech/ZendOptimizerPlus.git
 
 設定 php.ini
