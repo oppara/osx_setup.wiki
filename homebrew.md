@@ -24,11 +24,11 @@ Formula のアップデート
     % brew install waltarix/customs/tmux
 
     % brew install --wrap-pbcopy-and-pbpaste --wrap-launchctl reattach-to-user-namespace
-    % brew install readline
-    % brew install vim zsh-completions 
+    % brew install readline zsh-completions
+    % brew install --with-lua  vim  
     % brew install --universal gettext
     % brew install wget lv xz jq jsl hub
-    % brew install svn hg tig git-ftp the_silver_searcher
+    % brew install svn hg tig git-ftp git-now the_silver_searcher
     % brew install libxml2 cmigemo re2c nkf
     % brew install autoconf imagemagick libvpx icu4c libmcrypt
     % brew install memcached
@@ -72,6 +72,3 @@ Formula のアップデート
     % sudo ln -s /usr/bin/g++ /usr/bin/g++-4.2
     % sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2
 
-## git-now
-
-[gist](https://gist.github.com/oppara/6120377)
