@@ -35,8 +35,17 @@ install ruby
     % gem install bundler
     % rbenv rehash
 
-## gem
+## gems
 
-    % gem install pit
-    % gem install git-issue
-    % gem install compass
+* bundler
+* chef
+* berkshelf
+* middleman
+* serverspec
+* pit
+* cucumber
+* mechanize
+* knife-solo
+* capistrano
+* geocoder
+* calabash-cucumber
