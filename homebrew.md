@@ -7,6 +7,11 @@
 
     % ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"
 
+## BSD 系のコマンドを GNU 系に置き換える
+<http://blog.akagi.jp/archives/2661.html>
+    % brew install gnu-sed --default-names
+    % brew install coreutils
+
 ## Formula
 
 Formula のアップデート
