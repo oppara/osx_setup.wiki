@@ -9,6 +9,7 @@
 
 ## BSD 系のコマンドを GNU 系に置き換える
 <http://blog.akagi.jp/archives/2661.html>
+
     % brew install gnu-sed --default-names
     % brew install coreutils
 
