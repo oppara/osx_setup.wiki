@@ -6,48 +6,12 @@
 ## インストール
 
     % ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"
-
-## BSD 系のコマンドを GNU 系に置き換える
-<http://blog.akagi.jp/archives/2661.html>
-
-    % brew install gnu-sed --default-names
-    % brew install coreutils
-
-## Formula
-
-Formula のアップデート
-
-    % brew update
-    % brew install --with-pcre git
+    % git clone git@github.com:oppara/dotfiles.git
+    % cd dotfiles
+    % brew bundle
 
 
-[mac の zsh で日本語の濁点・半濁点付き仮名を正常に補完できる様にする](http://blog.asial.co.jp/1043)
-
-    % brew tap waltarix/customs
-    % brew install --disable-etcdir waltarix/customs/zsh
-        # /etc/shellsに/usr/local/bin/zshを追加
-    % chsh -s /usr/local/bin/zsh
-    % brew install waltarix/customs/tmux
-
-    % brew install --wrap-pbcopy-and-pbpaste --wrap-launchctl reattach-to-user-namespace
-    % brew install readline zsh-completions
-    % brew install --with-lua  vim  
-    % brew install --universal gettext
-    % brew install wget lv xz jq jsl hub
-    % brew install svn hg tig git-ftp git-now the_silver_searcher
-    % brew install libxml2 cmigemo re2c nkf
-    % brew install autoconf imagemagick libvpx icu4c libmcrypt
-    % brew install memcached
-    % brew install jpeg libpng freetype
-    % brew install --with-openssl mongo
-    % ln -sfv /usr/local/opt/mongodb/*.plist ~/Library/LaunchAgents
-    % launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist
-
-    % brew tap homebrew/dupes 
-    % export CC=gcc
-    % brew install --HEAD -f --use-llvm screen 
-
-## GCC
+## GCCで困った場合
     % brew tap homebrew/versions 
     % brew install gcc48
     % gcc -dumpversion 
@@ -69,7 +33,7 @@ Formula のアップデート
     lrwxr-xr-x  1 root  wheel  12  8  6 16:08 /usr/bin/gcc -> llvm-gcc-4.2
 
 
-## ncurses のインストールではまる
+## ncurses のインストールではまった場合
 
     configure: error: C++ preprocessor "/lib/cpp" fails sanity check
 
