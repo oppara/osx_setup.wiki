@@ -1,6 +1,6 @@
 # vagrant plugin
 
-* Shahara
+* shahara
 * vagrant-global-status
 * vagrant-vbguest
 * vagrant-omnibus
