@@ -24,3 +24,4 @@
 * [Unburner] (https://chrome.google.com/webstore/detail/nffehaffffkpgiloohpklpanbfhnkocb)
 * [Vichrome] (https://chrome.google.com/webstore/detail/gghkfhpblkcmlkmpcpgaajbbiikbhpdi)
 
+* [Flavoured Favicon] (https://chrome.google.com/webstore/detail/flavoured-favicon/dlegfippiljfbacmikdigaimfngdibgh)
