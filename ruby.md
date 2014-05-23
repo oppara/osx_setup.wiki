@@ -49,3 +49,4 @@ install ruby
 * capistrano
 * geocoder
 * calabash-cucumber
+* sheet http://blog.glidenote.com/blog/2012/04/16/sheet/
