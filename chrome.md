@@ -23,5 +23,5 @@
 * [Tracking Token Stripper] (https://github.com/jparise/chrome-utm-stripper)
 * [Unburner] (https://chrome.google.com/webstore/detail/nffehaffffkpgiloohpklpanbfhnkocb)
 * [Vichrome] (https://chrome.google.com/webstore/detail/gghkfhpblkcmlkmpcpgaajbbiikbhpdi)
-
+* [Tab Aligner] (https://chrome.google.com/webstore/detail/tab-aligner/cegjnbajkdmaijhcimmajappmimkohhe?hl=ja)
 * [Flavoured Favicon] (https://chrome.google.com/webstore/detail/flavoured-favicon/dlegfippiljfbacmikdigaimfngdibgh)
