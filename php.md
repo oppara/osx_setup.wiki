@@ -71,6 +71,10 @@ zend_extension="/usr/local/php/xdebug.so"
     % sudo pear install phpunit/PHPUnit_Story
     % sudo pear install phpunit/PHPUnit_SkeletonGenerator
 
+CakePHP2系は、phpunit4系未対応
+
+    % sudo pear install -o phpunit/PHPUnit-3.7.30
+
 ## 5系のpecl
 
     % sudo pecl install apc
