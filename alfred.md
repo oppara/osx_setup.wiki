@@ -3,3 +3,4 @@
 - [Google Translate](https://github.com/thomashempel/AlfredGoogleTranslateWorkflow)
 http://blog.mah-lab.com/2014/05/31/realtime-translation-alfred-workflow/
 - [alfred-pinboard](https://github.com/eknkc/alfred-pinboard)
+- [dash](https://github.com/Kapeli/Dash-Alfred-Workflow)
