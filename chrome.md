@@ -26,6 +26,7 @@
 * [Tab Aligner] (https://chrome.google.com/webstore/detail/tab-aligner/cegjnbajkdmaijhcimmajappmimkohhe?hl=ja)
 * [Flavoured Favicon] (https://chrome.google.com/webstore/detail/flavoured-favicon/dlegfippiljfbacmikdigaimfngdibgh)
 * [Octotree] (https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc)
+* [拡張機能Twitter へ投稿] (https://chrome.google.com/webstore/detail/twitter-%E3%81%B8%E6%8A%95%E7%A8%BF/pglpbgopppkkipfmpilgpfjifnigkbmj?hl=ja&authuser=1)
 * [LTTM] (https://chrome.google.com/webstore/detail/lttm/jdidcgkdggndpodjbipodfefnpgjooeh)
 
 ![ミサワ](http://jigokuno.img.jugem.jp/20100629_1861572.gif) 
