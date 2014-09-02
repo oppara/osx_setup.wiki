@@ -2,6 +2,7 @@
 
 * [1Password] (https://agilebits.com/onepassword)
 * [AdBlock] (https://chrome.google.com/webstore/detail/gighmmpiobklfepjocnamgkkbiglidom)
+* [amazon-url-modifier] (https://chrome.google.com/webstore/detail/amazon-url-modifier/ajhdkbkpmpojmimfcdhhepjoobmknkck)
 * [BuiltWith Technology Profiler] (https://chrome.google.com/webstore/detail/dapjbgnjinbpoindlpdmhochffioedbn)
 * [ColorZilla] (https://chrome.google.com/webstore/detail/bhlhnicpbhignbdhedgjhgdocnmhomnp)
 * [Dev HTTP Client] (https://chrome.google.com/webstore/detail/aejoelaoggembcahagimdiliamlcdmfm)
@@ -28,5 +29,6 @@
 * [Octotree] (https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc)
 * [拡張機能Twitter へ投稿] (https://chrome.google.com/webstore/detail/twitter-%E3%81%B8%E6%8A%95%E7%A8%BF/pglpbgopppkkipfmpilgpfjifnigkbmj?hl=ja&authuser=1)
 * [LTTM] (https://chrome.google.com/webstore/detail/lttm/jdidcgkdggndpodjbipodfefnpgjooeh)
+* [Sourcegraph] (https://chrome.google.com/webstore/detail/sourcegraph/dgjhfomjieaadpoljlnidmbgkdffpack?hl=en)
 
 ![ミサワ](http://jigokuno.img.jugem.jp/20100629_1861572.gif) 
