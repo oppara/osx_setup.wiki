@@ -1,5 +1,11 @@
 #php
 
+[PHP 5.6/5.5/5.4/5.3 for OS X 10.6/10.7/10.8/10.9/10.10 as binary package](http://php-osx.liip.ch/)
+
+    % curl -s http://php-osx.liip.ch/install.sh | bash -s 5.6
+    % sudo  sh -c "echo 'date.timezone = Asia/Tokyo' > /usr/local/php5/php.d/99-my.ini"
+
+
 ## php4.4.9
 
 iconv周りの修正
@@ -89,7 +95,7 @@ apc.user_ttl=7200
 apc.enable_cli=1
 
 ```
-          
+
 or
 
 Zend OPcache
@@ -101,7 +107,7 @@ Zend OPcache
 opcache.fast_shutdown=1
 opcache.enable_cli=1
 ```
-                                                                                     
+
 ## vim
 
 関数辞書の書き出し
