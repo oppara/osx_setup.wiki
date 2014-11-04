@@ -4,6 +4,7 @@
 
     % curl -s http://php-osx.liip.ch/install.sh | bash -s 5.6
     % sudo  sh -c "echo 'date.timezone = Asia/Tokyo' > /usr/local/php5/php.d/99-my.ini"
+    % export PATH=/usr/local/php5/bin:$PATH
 
 
 ## php4.4.9
