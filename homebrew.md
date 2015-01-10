@@ -10,6 +10,7 @@
     % cd dotfiles
     % brew bundle
 
+[brew-file: Brewfileを扱うbrewallを改名した](http://rcmdnk.github.io/blog/2014/08/26/computer-mac-homebrew/)
 
 ## GCCで困った場合
     % brew tap homebrew/versions 
