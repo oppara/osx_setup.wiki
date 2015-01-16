@@ -13,6 +13,7 @@
 * [Google ドキュメント] (https://chrome.google.com/webstore/detail/aohghmighlieiainnegkcijnfilokake)
 * [Image Properties Context Menu] (https://chrome.google.com/webstore/detail/khagclindddokccfbmfmckaflngbmpon)
 * [Instapaper] (https://chrome.google.com/webstore/detail/pjalnmnmioafeenidfbjkghaglaenjbp)
+* [Octotree] (https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc?hl=ja)
 * [OneTab] (https://chrome.google.com/webstore/detail/chphlpgkkbolifaimnlloiipkdnihall)
 * [Pendule] (https://chrome.google.com/webstore/detail/gbkffbkamcejhkcaocmkdeiiccpmjfdi)
 * [Pinboard Plus] (https://chrome.google.com/webstore/detail/mphdppdgoagghpmmhodmfajjlloijnbd)
