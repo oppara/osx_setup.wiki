@@ -27,3 +27,8 @@ https://gist.github.com/oppara/2849380
 
     % cd /
     % sudo find . -name '.localized'|xargs sudo rm
+
+|レスポンスコード|説明|
+|---|---|
+|200|正常|
+|500|エラー|
