@@ -15,6 +15,7 @@
 * [Pearl Crescent Page Saver Basic](https://addons.mozilla.org/ja/firefox/addon/pagesaver/)
 * [RefControl](https://addons.mozilla.org/ja/firefox/addon/refcontrol/)
 * [Selenium IDE](http://seleniumhq.org/projects/ide/)
+* [Selenium IDE: PHP Formatters](https://addons.mozilla.org/en-US/firefox/addon/selenium-ide-php-formatters/?src=search)
 * [User Agent Switcher](https://addons.mozilla.org/ja/firefox/addon/user-agent-switcher/)
 * [Validator](https://addons.mozilla.org/en-US/firefox/addon/validator/)
 * [Web Developer](https://addons.mozilla.org/ja/firefox/addon/web-developer/)
