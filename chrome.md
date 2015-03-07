@@ -1,5 +1,8 @@
 ## extensions
 
+* [Octotree] (https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc?hl=ja)
+* [Pinboard Plus] (https://chrome.google.com/webstore/detail/mphdppdgoagghpmmhodmfajjlloijnbd)
+
 * [1Password] (https://agilebits.com/onepassword)
 * [AdBlock] (https://chrome.google.com/webstore/detail/gighmmpiobklfepjocnamgkkbiglidom)
 * [amazon-url-modifier] (https://chrome.google.com/webstore/detail/amazon-url-modifier/ajhdkbkpmpojmimfcdhhepjoobmknkck)
@@ -13,10 +16,8 @@
 * [Google ドキュメント] (https://chrome.google.com/webstore/detail/aohghmighlieiainnegkcijnfilokake)
 * [Image Properties Context Menu] (https://chrome.google.com/webstore/detail/khagclindddokccfbmfmckaflngbmpon)
 * [Instapaper] (https://chrome.google.com/webstore/detail/pjalnmnmioafeenidfbjkghaglaenjbp)
-* [Octotree] (https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc?hl=ja)
 * [OneTab] (https://chrome.google.com/webstore/detail/chphlpgkkbolifaimnlloiipkdnihall)
 * [Pendule] (https://chrome.google.com/webstore/detail/gbkffbkamcejhkcaocmkdeiiccpmjfdi)
-* [Pinboard Plus] (https://chrome.google.com/webstore/detail/mphdppdgoagghpmmhodmfajjlloijnbd)
 * [Shield For Chrome] (https://chrome.google.com/webstore/detail/cbaffjopmgmcijlkoafmgnaiciogpdel)
 * [SimpleClear] (https://chrome.google.com/webstore/detail/dpbboilcojikdnfpponljmiohnhdjcaj)
 * [SPDY indicator] (https://chrome.google.com/webstore/detail/mpbpobfflnpcgagjijhmgnchggcjblin)
