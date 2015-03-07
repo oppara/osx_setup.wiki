@@ -1,19 +1,22 @@
 ## extensions
 
 * [AdBlock] (https://chrome.google.com/webstore/detail/gighmmpiobklfepjocnamgkkbiglidom)
+* [BuiltWith Technology Profiler] (https://chrome.google.com/webstore/detail/dapjbgnjinbpoindlpdmhochffioedbn)
 * [ColorZilla] (https://chrome.google.com/webstore/detail/bhlhnicpbhignbdhedgjhgdocnmhomnp)
 * [Dev HTTP Client] (https://chrome.google.com/webstore/detail/aejoelaoggembcahagimdiliamlcdmfm)
 * [Octotree] (https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc?hl=ja)
 * [Pinboard Plus] (https://chrome.google.com/webstore/detail/mphdppdgoagghpmmhodmfajjlloijnbd)
+* [Pendule] (https://chrome.google.com/webstore/detail/gbkffbkamcejhkcaocmkdeiiccpmjfdi)
+* [Shield For Chrome] (https://chrome.google.com/webstore/detail/cbaffjopmgmcijlkoafmgnaiciogpdel)
 * [SpellBook] (https://chrome.google.com/webstore/detail/ihckioenbbjedpocnnennnehjaacojil)
 * [Tab Aligner] (https://chrome.google.com/webstore/detail/tab-aligner/cegjnbajkdmaijhcimmajappmimkohhe?hl=ja)
 * [Tracking Token Stripper] (https://github.com/jparise/chrome-utm-stripper)
 * [Vichrome] (https://chrome.google.com/webstore/detail/gghkfhpblkcmlkmpcpgaajbbiikbhpdi)
 
+----
 
 * [1Password] (https://agilebits.com/onepassword)
 * [amazon-url-modifier] (https://chrome.google.com/webstore/detail/amazon-url-modifier/ajhdkbkpmpojmimfcdhhepjoobmknkck)
-* [BuiltWith Technology Profiler] (https://chrome.google.com/webstore/detail/dapjbgnjinbpoindlpdmhochffioedbn)
 * [Empty New Tab Page] (https://chrome.google.com/webstore/detail/dpjamkmjmigaoobjbekmfgabipmfilij)
 * [Evernote Web Clipper] (https://chrome.google.com/webstore/detail/pioclpoplcdbaefihamjohnefbikjilc)
 * [Figure it Out] (https://chrome.google.com/webstore/detail/lialghmkggocekkpjbnoacohodmckfke)
@@ -22,8 +25,6 @@
 * [Image Properties Context Menu] (https://chrome.google.com/webstore/detail/khagclindddokccfbmfmckaflngbmpon)
 * [Instapaper] (https://chrome.google.com/webstore/detail/pjalnmnmioafeenidfbjkghaglaenjbp)
 * [OneTab] (https://chrome.google.com/webstore/detail/chphlpgkkbolifaimnlloiipkdnihall)
-* [Pendule] (https://chrome.google.com/webstore/detail/gbkffbkamcejhkcaocmkdeiiccpmjfdi)
-* [Shield For Chrome] (https://chrome.google.com/webstore/detail/cbaffjopmgmcijlkoafmgnaiciogpdel)
 * [SimpleClear] (https://chrome.google.com/webstore/detail/dpbboilcojikdnfpponljmiohnhdjcaj)
 * [SPDY indicator] (https://chrome.google.com/webstore/detail/mpbpobfflnpcgagjijhmgnchggcjblin)
 * [ThunderCloud (iCloud tabs)] (https://chrome.google.com/webstore/detail/kdjbkjcmgedoelefbopcifaffcdbehlc)
