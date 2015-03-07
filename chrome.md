@@ -1,6 +1,8 @@
 ## extensions
 
 * [AdBlock] (https://chrome.google.com/webstore/detail/gighmmpiobklfepjocnamgkkbiglidom)
+* [ColorZilla] (https://chrome.google.com/webstore/detail/bhlhnicpbhignbdhedgjhgdocnmhomnp)
+* [Dev HTTP Client] (https://chrome.google.com/webstore/detail/aejoelaoggembcahagimdiliamlcdmfm)
 * [Octotree] (https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc?hl=ja)
 * [Pinboard Plus] (https://chrome.google.com/webstore/detail/mphdppdgoagghpmmhodmfajjlloijnbd)
 
@@ -8,8 +10,7 @@
 * [1Password] (https://agilebits.com/onepassword)
 * [amazon-url-modifier] (https://chrome.google.com/webstore/detail/amazon-url-modifier/ajhdkbkpmpojmimfcdhhepjoobmknkck)
 * [BuiltWith Technology Profiler] (https://chrome.google.com/webstore/detail/dapjbgnjinbpoindlpdmhochffioedbn)
-* [ColorZilla] (https://chrome.google.com/webstore/detail/bhlhnicpbhignbdhedgjhgdocnmhomnp)
-* [Dev HTTP Client] (https://chrome.google.com/webstore/detail/aejoelaoggembcahagimdiliamlcdmfm)
+
 * [Empty New Tab Page] (https://chrome.google.com/webstore/detail/dpjamkmjmigaoobjbekmfgabipmfilij)
 * [Evernote Web Clipper] (https://chrome.google.com/webstore/detail/pioclpoplcdbaefihamjohnefbikjilc)
 * [Figure it Out] (https://chrome.google.com/webstore/detail/lialghmkggocekkpjbnoacohodmckfke)
