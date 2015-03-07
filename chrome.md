@@ -5,12 +5,13 @@
 * [Dev HTTP Client] (https://chrome.google.com/webstore/detail/aejoelaoggembcahagimdiliamlcdmfm)
 * [Octotree] (https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc?hl=ja)
 * [Pinboard Plus] (https://chrome.google.com/webstore/detail/mphdppdgoagghpmmhodmfajjlloijnbd)
+* [Tracking Token Stripper] (https://github.com/jparise/chrome-utm-stripper)
+
 
 
 * [1Password] (https://agilebits.com/onepassword)
 * [amazon-url-modifier] (https://chrome.google.com/webstore/detail/amazon-url-modifier/ajhdkbkpmpojmimfcdhhepjoobmknkck)
 * [BuiltWith Technology Profiler] (https://chrome.google.com/webstore/detail/dapjbgnjinbpoindlpdmhochffioedbn)
-
 * [Empty New Tab Page] (https://chrome.google.com/webstore/detail/dpjamkmjmigaoobjbekmfgabipmfilij)
 * [Evernote Web Clipper] (https://chrome.google.com/webstore/detail/pioclpoplcdbaefihamjohnefbikjilc)
 * [Figure it Out] (https://chrome.google.com/webstore/detail/lialghmkggocekkpjbnoacohodmckfke)
@@ -25,12 +26,10 @@
 * [SPDY indicator] (https://chrome.google.com/webstore/detail/mpbpobfflnpcgagjijhmgnchggcjblin)
 * [SpellBook] (https://chrome.google.com/webstore/detail/ihckioenbbjedpocnnennnehjaacojil)
 * [ThunderCloud (iCloud tabs)] (https://chrome.google.com/webstore/detail/kdjbkjcmgedoelefbopcifaffcdbehlc)
-* [Tracking Token Stripper] (https://github.com/jparise/chrome-utm-stripper)
 * [Unburner] (https://chrome.google.com/webstore/detail/nffehaffffkpgiloohpklpanbfhnkocb)
 * [Vichrome] (https://chrome.google.com/webstore/detail/gghkfhpblkcmlkmpcpgaajbbiikbhpdi)
 * [Tab Aligner] (https://chrome.google.com/webstore/detail/tab-aligner/cegjnbajkdmaijhcimmajappmimkohhe?hl=ja)
 * [Flavoured Favicon] (https://chrome.google.com/webstore/detail/flavoured-favicon/dlegfippiljfbacmikdigaimfngdibgh)
-* [Octotree] (https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc)
 * [拡張機能Twitter へ投稿] (https://chrome.google.com/webstore/detail/twitter-%E3%81%B8%E6%8A%95%E7%A8%BF/pglpbgopppkkipfmpilgpfjifnigkbmj?hl=ja&authuser=1)
 * [LTTM] (https://chrome.google.com/webstore/detail/lttm/jdidcgkdggndpodjbipodfefnpgjooeh)
 * [Sourcegraph] (https://chrome.google.com/webstore/detail/sourcegraph/dgjhfomjieaadpoljlnidmbgkdffpack?hl=en)
