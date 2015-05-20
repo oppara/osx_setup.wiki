@@ -6,6 +6,23 @@
     % sudo  sh -c "echo 'date.timezone = Asia/Tokyo' > /usr/local/php5/php.d/99-my.ini"
     % export PATH=/usr/local/php5/bin:$PATH
 
+## composer
+
+```
+% cd ~/bin
+% curl -sS https://getcomposer.org/installer | php
+% mv composer.phar composer
+% ./composer global require fabpot/php-cs-fixer
+% ./composer global require phpunit/phpunit
+% export PATH="$PATH:$HOME/.composer/vendor/bin"
+```
+
+
+## vim
+
+関数辞書の書き出し
+
+    % php -r '$f=get_defined_functions();echo join("\n",$f["internal"]);' | sort > php.dict
 
 ## php4.4.9
 
@@ -109,8 +126,3 @@ opcache.fast_shutdown=1
 opcache.enable_cli=1
 ```
 
-## vim
-
-関数辞書の書き出し
-
-    % php -r '$f=get_defined_functions();echo join("\n",$f["internal"]);' | sort > php.dict
