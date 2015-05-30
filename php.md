@@ -14,6 +14,7 @@
 % mv composer.phar composer
 % ./composer global require fabpot/php-cs-fixer
 % ./composer global require phpunit/phpunit
+% ./composer global require squizlabs/php_codesniffer
 % export PATH="$PATH:$HOME/.composer/vendor/bin"
 ```
 
