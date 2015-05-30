@@ -15,6 +15,8 @@
 % ./composer global require fabpot/php-cs-fixer
 % ./composer global require phpunit/phpunit
 % ./composer global require squizlabs/php_codesniffer
+% ./composer global require phpunit/phpunit-skeleton-generator
+% ./composer global require phpunit/php-code-coverage
 % export PATH="$PATH:$HOME/.composer/vendor/bin"
 ```
 
@@ -126,4 +128,3 @@ Zend OPcache
 opcache.fast_shutdown=1
 opcache.enable_cli=1
 ```
-
