@@ -16,5 +16,5 @@
 * [[vagrant-plugin]]
 
 
-
-```
+[gh-open](https://github.com/typester/gh-open)
+http://webtech-walker.com/archive/2014/06/peco-ghq-gh-open.html
