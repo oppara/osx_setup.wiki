@@ -1,6 +1,6 @@
 ## theme
 
-* https://chrome.google.com/webstore/detail/black-white-theme/fmohofkmppcgglcmlccpbokkkefigipi?hl=ja
+* [Black & white theme](https://chrome.google.com/webstore/detail/black-white-theme/fmohofkmppcgglcmlccpbokkkefigipi?hl=ja)
 
 ## extensions
 
