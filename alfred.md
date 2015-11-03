@@ -1,3 +1,9 @@
+## Web Search
+
+alfred://customsearch/SPACE%20ALC/alc/utf8/noplus/http://eow.alc.co.jp/search?q={query}
+
+alfred://customsearch/pinboard/pin/utf8/noplus/https://pinboard.in/search/u:oppara?query={query}
+
 ## Alfred Workflow
 
 - [Google Translate](https://github.com/thomashempel/AlfredGoogleTranslateWorkflow)
