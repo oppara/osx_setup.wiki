@@ -1,4 +1,8 @@
-# vagrant plugin
+# Vagrant plugin
+
+
+[dotenvを利用して環境ごとでVagrantfileの設定値を変更してみる](http://blog.glidenote.com/blog/2014/02/26/vagrant-dotenv/)
+
 
 ```
 % vagrant plugin install dotenv
@@ -7,6 +11,3 @@
 % vagrant plugin install vagrant-cachier
 % vagrant plugin install vagrant-vbguest
 ```
-
-[dotenvを利用して環境ごとでVagrantfileの設定値を変更してみる](http://blog.glidenote.com/blog/2014/02/26/vagrant-dotenv/)
-
