@@ -1,7 +1,12 @@
 # vagrant plugin
 
-* sahara
-* vagrant-global-status
-* vagrant-cachier
-* vagrant-vbguest
+```
+% vagrant plugin install dotenv
+% vagrant plugin install sahara
+% vagrant plugin install vagrant-global-status
+% vagrant plugin install vagrant-cachier
+% vagrant plugin install vagrant-vbguest
+```
+
+[dotenvを利用して環境ごとでVagrantfileの設定値を変更してみる](http://blog.glidenote.com/blog/2014/02/26/vagrant-dotenv/)
 
