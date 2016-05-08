@@ -34,4 +34,4 @@ install
 
 ## npm
 
-    % npm install -g eslint eslint-cli grunt-cli bower
+    % npm install -g eslint eslint-cli bower
