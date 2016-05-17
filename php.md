@@ -18,6 +18,9 @@
 % ./composer global require phpunit/phpunit-skeleton-generator
 % ./composer global require phpunit/php-code-coverage
 % export PATH="$PATH:$HOME/.composer/vendor/bin"
+
+% composer selfupdate
+% composer global update
 ```
 
 
