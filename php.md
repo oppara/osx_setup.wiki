@@ -12,12 +12,15 @@
 % cd ~/bin
 % curl -sS https://getcomposer.org/installer | php
 % mv composer.phar composer
-% ./composer global require fabpot/php-cs-fixer
-% ./composer global require phpunit/phpunit
-% ./composer global require squizlabs/php_codesniffer
-% ./composer global require phpunit/phpunit-skeleton-generator
-% ./composer global require phpunit/php-code-coverage
 % export PATH="$PATH:$HOME/.composer/vendor/bin"
+
+% composer global require fabpot/php-cs-fixer
+% composer global require phpunit/phpunit
+% composer global require squizlabs/php_codesniffer
+% composer global require phpunit/phpunit-skeleton-generator
+% composer global require phpunit/php-code-coverage
+% composer global require stecman/composer-bash-completion-plugin dev-master
+
 
 % composer selfupdate
 % composer global update
