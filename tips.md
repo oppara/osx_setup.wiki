@@ -1,6 +1,6 @@
 ## hostnameを変える
 
-    % scutil --set HostName oohara-macbook
+    % scutil --set HostName oppara-macbook
 
 ## QuickLookウィンドウ内のテキストを選択できるようにする
 
