@@ -39,5 +39,6 @@ export GIT_COMMITTER_EMAIL='oppara'
 
 ```
 # csrutil disable
+# reboot
 # csrutil enable
 ```
