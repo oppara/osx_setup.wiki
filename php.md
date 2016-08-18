@@ -20,6 +20,7 @@
 % composer global require phpunit/phpunit-skeleton-generator
 % composer global require phpunit/php-code-coverage
 % composer global require stecman/composer-bash-completion-plugin dev-master
+% composer global require "fxp/composer-asset-plugin:^1.2.0"
 
 
 % composer selfupdate
