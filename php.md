@@ -14,12 +14,11 @@
 % mv composer.phar composer
 % export PATH="$PATH:$HOME/.composer/vendor/bin"
 
-% composer global require friendsofphp/php-cs-fixer
-% composer global require phpunit/phpunit
-% composer global require squizlabs/php_codesniffer
-% composer global require phpunit/phpunit-skeleton-generator
-% composer global require phpunit/php-code-coverage
 % composer global require stecman/composer-bash-completion-plugin dev-master
+% composer global require friendsofphp/php-cs-fixer
+% composer global require squizlabs/php_codesniffer
+% composer global require phpunit/phpunit
+% composer global require phpunit/phpunit-skeleton-generator
 % composer global require "fxp/composer-asset-plugin:^1.2.0"
 
 
