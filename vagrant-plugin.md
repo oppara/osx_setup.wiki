@@ -11,7 +11,6 @@
 % vagrant plugin install vagrant-berkshelf
 % vagrant plugin install vagrant-cachier
 % vagrant plugin install vagrant-docker-compose
-% vagrant plugin install vagrant-global-status
 % vagrant plugin install vagrant-hostsupdater
 % vagrant plugin install vagrant-omnibus
 ```
