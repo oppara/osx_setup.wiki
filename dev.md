@@ -37,8 +37,16 @@ export GIT_COMMITTER_EMAIL='oppara'
 
 ## SIP
 
+cmd+rで再起動
+
 ```
-# csrutil disable
-# reboot
-# csrutil enable
+% csrutil disable
+% reboot
 ```
+
+```
+% csrutil enable
+% reboot
+```
+
+[LiteIcon](http://freemacsoft.net/liteicon/)
