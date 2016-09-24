@@ -37,9 +37,10 @@ install ruby
 
 ## gems
 
-    % gem install bundler bundle capistrano  -no-ri --no-rdoc
+    % gem install bundler bundle  -no-ri --no-rdoc
 
 
+* capistrano
 * serverspec
 * pit
 * middleman
