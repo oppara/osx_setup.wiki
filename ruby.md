@@ -20,9 +20,9 @@ list all available versions
 
 install ruby
 
-    % brew install openssl
-    % CONFIGURE_OPTS="--with-openssl-dir=/usr/local --with-readline-dir=/usr/local --with-iconv-dir=/usr" rbenv install 2.0.0-p247
-    % rbenv global 2.0.0-p247
+    % brew install rbenv ruby-build rbenv-bundler openssl
+    % CONFIGURE_OPTS="--with-openssl-dir=/usr/local --with-readline-dir=/usr/local --with-iconv-dir=/usr" rbenv install 2.2.5
+    % rbenv global 2.2.5
     % rbenv rehash
     % ruby -v
 
@@ -31,13 +31,15 @@ install ruby
 
     % brew install rbenv-bundler
 
-    % rbenv global 2.0.0-p247       # gemをインストールするバージョンを指定
+    % rbenv global 2.2.5       # gemをインストールするバージョンを指定
     % gem install bundler
     % rbenv rehash
 
 ## gems
 
 * bundler
+* bundle
+* capistrano
 * chef
 * berkshelf
 * middleman
@@ -46,7 +48,6 @@ install ruby
 * cucumber
 * mechanize
 * knife-solo
-* capistrano
 * geocoder
 * calabash-cucumber
 * sheet http://blog.glidenote.com/blog/2012/04/16/sheet/
