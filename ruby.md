@@ -37,14 +37,14 @@ install ruby
 
 ## gems
 
-* bundler
-* bundle
-* capistrano
-* chef
-* berkshelf
-* middleman
+    % gem install bundler bundle capistrano  -no-ri --no-rdoc
+
+
 * serverspec
 * pit
+* middleman
+* chef
+* berkshelf
 * cucumber
 * mechanize
 * knife-solo
