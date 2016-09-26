@@ -40,6 +40,7 @@ install ruby
     % gem install bundler bundle  -no-ri --no-rdoc
 
 
+* ansible_tools
 * capistrano
 * serverspec
 * pit
