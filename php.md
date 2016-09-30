@@ -2,7 +2,7 @@
 
 [PHP 5.6/5.5/5.4/5.3 for OS X 10.6/10.7/10.8/10.9/10.10 as binary package](http://php-osx.liip.ch/)
 
-    % curl -s http://php-osx.liip.ch/install.sh | bash -s 5.6
+    % curl -s https://php-osx.liip.ch/install.sh | bash -s 5.6
     % sudo  sh -c "echo 'date.timezone = Asia/Tokyo' > /usr/local/php5/php.d/99-my.ini"
     % export PATH=/usr/local/php5/bin:$PATH
 
