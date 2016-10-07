@@ -11,6 +11,7 @@
 * [[php]]
 * [[ruby]]
 * [[node]]
+* [[go]]
 * [[postgresql]]
 * [[mysql]]
 * [[vagrant-plugin]]
