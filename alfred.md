@@ -1,8 +1,12 @@
 ## Web Search
 
-alfred://customsearch/SPACE%20ALC/alc/utf8/noplus/http://eow.alc.co.jp/search?q={query}
+alc
 
-alfred://customsearch/pinboard/pin/utf8/noplus/https://pinboard.in/search/u:oppara?query={query}
+    alfred://customsearch/alc/alc/utf8/nospace/http%3A%2F%2Feow.alc.co.jp%2Fsearch%3Fq%3D%7Bquery%7D
+
+pinborad
+
+    alfred://customsearch/pinboard/pin/utf8/nospace/https%3A%2F%2Fpinboard.in%2Fu%3Aoppara%2Ft%3A%7Bquery%7D
 
 ## Alfred Workflow
 
