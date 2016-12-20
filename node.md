@@ -34,5 +34,6 @@ install
 
 ## npm
 
+    % npm i -g yarn
     % npm i -g bower eslint eslint-cli grunt-cli eslint_d
     % npm i -g eslint-config-airbnb eslint-plugin-import eslint-plugin-react eslint-plugin-jsx-a11y
