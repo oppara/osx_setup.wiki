@@ -2,6 +2,14 @@
 
     % scutil --set HostName oppara-macbook
 
+## キーリピート
+
+https://github.com/markandrewj/Karabiner-Elements/blob/391b860aa4e4091c2617024ef2afef4da75fcefe/examples/key_repeat.md
+
+    % defaults write -g InitialKeyRepeat -int 10 # normal minimum is 15 (225 ms)
+    % defaults write -g KeyRepeat -int 1 # normal minimum is 2 (30 ms)
+
+
 ## QuickLookウィンドウ内のテキストを選択できるようにする
 
     % defaults write com.apple.finder QLEnableTextSelection -bool TRUE; killall Finder
@@ -17,7 +25,8 @@
 
 ## Vimで挿入モードから抜ける時に英数入力に切り替える
 
-https://gist.github.com/oppara/2849380
+http://qiita.com/oppara/items/5f70c9e67415a0a16979
+
 
 ## locateを有効化
 
