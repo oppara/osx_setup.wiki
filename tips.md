@@ -9,6 +9,10 @@ https://github.com/markandrewj/Karabiner-Elements/blob/391b860aa4e4091c2617024ef
     % defaults write -g InitialKeyRepeat -int 10 # normal minimum is 15 (225 ms)
     % defaults write -g KeyRepeat -int 1 # normal minimum is 2 (30 ms)
 
+El Capitanの場合
+
+    % defaults write NSGlobalDomain InitialKeyRepeat -int 8
+    % defaults write NSGlobalDomain KeyRepeat -int 0
 
 ## QuickLookウィンドウ内のテキストを選択できるようにする
 
