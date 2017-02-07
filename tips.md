@@ -41,3 +41,7 @@ http://qiita.com/oppara/items/5f70c9e67415a0a16979
 |---|---|
 |200|正常|
 |500|エラー|
+
+全部の設定値をダンプするワンライナー
+
+    % echo $(defaults domains) | tr -s ',' '\n' | while read domain; do; defaults read $domain; done;
