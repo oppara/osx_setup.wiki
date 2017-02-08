@@ -11,8 +11,9 @@ https://github.com/markandrewj/Karabiner-Elements/blob/391b860aa4e4091c2617024ef
 
 El Capitanの場合
 
-    % defaults write NSGlobalDomain InitialKeyRepeat -int 10
+    % defaults write NSGlobalDomain InitialKeyRepeat -int 12
     % defaults write NSGlobalDomain KeyRepeat -int 3
+    % defaults write -g ApplePressAndHoldEnabled -bool false
 
 ## QuickLookウィンドウ内のテキストを選択できるようにする
 
