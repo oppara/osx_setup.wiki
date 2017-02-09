@@ -6,8 +6,8 @@
 
 https://github.com/markandrewj/Karabiner-Elements/blob/391b860aa4e4091c2617024ef2afef4da75fcefe/examples/key_repeat.md
 
-    % defaults write -g InitialKeyRepeat -int 10 # normal minimum is 15 (225 ms)
-    % defaults write -g KeyRepeat -int 1 # normal minimum is 2 (30 ms)
+    % defaults write -g InitialKeyRepeat -int 13 # normal minimum is 15 (225 ms)
+    % defaults write -g KeyRepeat -int 2 # normal minimum is 2 (30 ms)
 
 El Capitanの場合
 
