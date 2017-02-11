@@ -50,3 +50,22 @@ http://qiita.com/oppara/items/5f70c9e67415a0a16979
 全部の設定値をダンプするワンライナー
 
     % echo $(defaults domains) | tr -s ',' '\n' | while read domain; do; defaults read $domain; done;
+
+## defaultsコマンドで設定できる値の調べ方
+
+```
+$ defaults read > defaults_bef.txt
+$ defaults -currentHost read > defaults_currentHost_bef.txt
+```
+
+設定値を変更後
+
+```
+$ defaults read > defaults_aft.txt
+$ defaults -currentHost read > defaults_currentHost_aft.txt
+```
+
+```
+$ diff -uBb defaults_aft.txt defaults_bef.txt
+$ diff -uBb defaults_currentHost_aft.txt defaults_currentHost_bef.txt
+```
