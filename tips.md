@@ -66,6 +66,6 @@ $ defaults -currentHost read > defaults_currentHost_aft.txt
 ```
 
 ```
-$ diff -uBb defaults_aft.txt defaults_bef.txt
-$ diff -uBb defaults_currentHost_aft.txt defaults_currentHost_bef.txt
+$ diff -uBb defaults_bef.txt defaults_aft.txt
+$ diff -uBb defaults_currentHost_bef.txt defaults_currentHost_aft.txt
 ```
