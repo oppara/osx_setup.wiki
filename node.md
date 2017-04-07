@@ -37,4 +37,9 @@ install
     % npm i -g yarn
     % npm i -g bower eslint eslint-cli grunt-cli eslint_d
     % npm i -g eslint-config-airbnb eslint-plugin-import eslint-plugin-react eslint-plugin-jsx-a11y
-    % npm install -g hicat
+    % npm i -g hicat
+
+[textlint](https://github.com/textlint/textlint)
+
+    % npm i -g textlint textlint-rule-preset-japanese textlint-rule-prh textlint-rule-no-mix-dearu-desumasu
+    % npm i -g textlint-rule-spellcheck-tech-word
