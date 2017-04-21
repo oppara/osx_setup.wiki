@@ -30,6 +30,10 @@ Wordpress
 ```
 % curl  "https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar" -o ~/bin/wp
 % chmod 0755 ~/bin/wp
+
+% git clone https://github.com/WordPress-Coding-Standards/WordPress-Coding-Standards.git ~/.composer/vendor/squizlabs/php_codesniffer/CodeSniffer/Standards/WordPress
+% phpcs --config-set installed_paths ~/.composer/vendor/squizlabs/php_codesniffer/CodeSniffer/Standards/WordPress
+% phpcs -i
 ```
 
 ## vim
