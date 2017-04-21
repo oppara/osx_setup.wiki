@@ -26,6 +26,11 @@
 % composer global update
 ```
 
+Wordpress
+```
+% curl  "https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar" -o ~/bin/wp
+% chmod 0755 ~/bin/wp
+```
 
 ## vim
 
