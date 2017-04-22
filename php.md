@@ -15,10 +15,10 @@
 % export PATH="$PATH:$HOME/.composer/vendor/bin"
 
 % composer global require stecman/composer-bash-completion-plugin dev-master
-% composer global require friendsofphp/php-cs-fixer
-% composer global require squizlabs/php_codesniffer
 % composer global require phpunit/phpunit
 % composer global require phpunit/phpunit-skeleton-generator
+% composer global require friendsofphp/php-cs-fixer
+% composer global require squizlabs/php_codesniffer
 % composer global require "fxp/composer-asset-plugin:^1.2.0"
 
 
@@ -31,8 +31,8 @@ Wordpress
 % curl  "https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar" -o ~/bin/wp
 % chmod 0755 ~/bin/wp
 
-% git clone https://github.com/WordPress-Coding-Standards/WordPress-Coding-Standards.git ~/.composer/vendor/squizlabs/php_codesniffer/CodeSniffer/Standards/WordPress
-% phpcs --config-set installed_paths ~/.composer/vendor/squizlabs/php_codesniffer/CodeSniffer/Standards/WordPress
+% composer global require "wp-coding-standards/wpcs:*"                                                                                                                                                      
+% phpcs --config-set installed_paths ~/.composer/vendor/wp-coding-standards/wpcs/ 
 % phpcs -i
 ```
 
