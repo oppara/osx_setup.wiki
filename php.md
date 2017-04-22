@@ -24,6 +24,7 @@
 
 % composer selfupdate
 % composer global update
+% composer global show -s  
 ```
 
 Wordpress
