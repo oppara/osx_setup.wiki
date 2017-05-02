@@ -19,7 +19,8 @@
 % composer global require phpunit/phpunit-skeleton-generator
 % composer global require friendsofphp/php-cs-fixer
 % composer global require squizlabs/php_codesniffer
-% composer global require "fxp/composer-asset-plugin:^1.2.0"
+% composer global require phpmd/phpmd
+
 
 
 % composer selfupdate
