@@ -1,4 +1,4 @@
-#php
+## php
 
 [PHP 5.6/5.5/5.4/5.3 for OS X 10.6/10.7/10.8/10.9/10.10 as binary package](http://php-osx.liip.ch/)
 
