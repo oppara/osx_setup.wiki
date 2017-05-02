@@ -17,7 +17,6 @@
 % composer global require stecman/composer-bash-completion-plugin dev-master
 % composer global require phpunit/phpunit
 % composer global require phpunit/phpunit-skeleton-generator
-% composer global require friendsofphp/php-cs-fixer
 % composer global require squizlabs/php_codesniffer
 % composer global require phpmd/phpmd
 
