@@ -11,32 +11,9 @@ https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 ## composer
 
 ```
-% cd ~/bin
-% curl -sS https://getcomposer.org/installer | php
-% mv composer.phar composer
-% export PATH="$PATH:$HOME/.composer/vendor/bin"
-
-% composer global require stecman/composer-bash-completion-plugin dev-master
-% composer global require phpunit/phpunit
-% composer global require phpunit/phpunit-skeleton-generator
-% composer global require squizlabs/php_codesniffer
-% composer global require phpmd/phpmd
-
-
-
 % composer selfupdate
 % composer global update
 % composer global show -s  
-```
-
-Wordpress
-```
-% curl  "https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar" -o ~/bin/wp
-% chmod 0755 ~/bin/wp
-
-% composer global require "wp-coding-standards/wpcs:*"                                                                                                                                                      
-% phpcs --config-set installed_paths ~/.composer/vendor/wp-coding-standards/wpcs/ 
-% phpcs -i
 ```
 
 ## vim
