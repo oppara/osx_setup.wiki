@@ -38,7 +38,8 @@ install
     % npm i -g bower eslint eslint-cli grunt-cli eslint_d
     % npm i -g eslint-config-airbnb eslint-plugin-import eslint-plugin-react eslint-plugin-jsx-a11y
     % npm i -g hicat
-　　　　　　　　% npm i -g htmlhint
+    % npm i -g htmlhint
+    % npm i -g js-beautify 
 
 [textlint](https://github.com/textlint/textlint)
 
