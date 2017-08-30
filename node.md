@@ -46,3 +46,7 @@ install
     % npm i -g textlint textlint-rule-max-ten 
     % npm i -g textlint-rule-preset-japanese textlint-rule-no-mix-dearu-desumasu
     % npm i -g textlint-rule-spellcheck-tech-word textlint-rule-prh
+
+更新
+
+    % npm up -g
