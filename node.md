@@ -40,6 +40,7 @@ install
     % npm i -g hicat
     % npm i -g htmlhint
     % npm i -g js-beautify 
+    % npm i -g jsonlint
 
 [textlint](https://github.com/textlint/textlint)
 
