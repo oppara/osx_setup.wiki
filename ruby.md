@@ -37,7 +37,7 @@ install ruby
 
 ## gems
 
-    % gem install bundler bundle  -no-ri --no-rdoc
+    % gem install bundler -no-ri --no-rdoc
 
 
 * ansible_tools
