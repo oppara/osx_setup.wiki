@@ -41,6 +41,7 @@ install
     % npm i -g htmlhint
     % npm i -g js-beautify 
     % npm i -g jsonlint
+    % npm i -g grunt-cli 
 
 [textlint](https://github.com/textlint/textlint)
 
