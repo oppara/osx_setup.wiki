@@ -1,4 +1,4 @@
 ```
 % sudo easy_install pip
-% pip install yamllint
+% sudo pip install yamllint
 ```
