@@ -14,6 +14,7 @@ https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 % composer selfupdate
 % composer global update
 % composer global show -s  
+% composer global require hirak/prestissimo
 ```
 
 ## vim
