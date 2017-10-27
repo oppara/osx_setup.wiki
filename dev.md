@@ -50,4 +50,6 @@ cmd+rで再起動
 % reboot
 ```
 
-[LiteIcon](http://freemacsoft.net/liteicon/)
+### icon変更
+
+[LiteIcon.app](http://www.freemacsoft.net/liteicon/)
