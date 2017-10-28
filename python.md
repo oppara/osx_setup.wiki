@@ -24,6 +24,5 @@ install python
     % pyenv versions
 
 ```
-% sudo easy_install pip
-% sudo pip install yamllint
+% pip install yamllint
 ```
