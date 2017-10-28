@@ -1,4 +1,4 @@
-## anyenv + rbenv
+## anyenv + plenv
 
 install
 
