@@ -1,38 +1,28 @@
 http://nodejs.org/
 
-## nodenv
-- https://github.com/OiNutter/nodenv
-- https://github.com/OiNutter/node-build
+## anyenv + ndenv
 
 install
 
-    % git clone git://github.com/OiNutter/nodenv.git ~/.nodenv
-    % git clone git://github.com/OiNutter/node-build.git ~/.nodenv/plugins/node-build
+    % anyenv install ndrbenv
+    % exec $SHELL -l
 
-~/.zshenv or ~/.bash_profile
+list all available versions
 
-    if test -d "$HOME/.nodenv/bin"; then
-        export PATH=$HOME/.nodenv/bin:$PATH
-        eval "$(nodenv init -)"
-     fi
-
-
+    % ndenv install -l
 
 install node
 
-    % nodenv install 0.10.12
-    % nodenv global 0.10.12
-    % nodenv rehash
+    % ndenv install v8.8.1
+    % ndenv global v8.8.1
+    % ndenv rehash
+    % node --version
+    % ndenv versions
 
-## homebrew
-
-install
-
-    % brew install node
-
-/usr/local/share/npm/bin をパスに追加しておく
 
 ## npm
+
+    % npm i -g npm
 
     % npm i -g yarn
     % npm i -g eslint eslint-cli grunt-cli eslint_d
