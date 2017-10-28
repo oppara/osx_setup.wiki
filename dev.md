@@ -7,6 +7,7 @@
 * [[perl]]
 * [[php]]
 * [[ruby]]
+* [[python]]
 * [[node]]
 * [[go]]
 * [[postgresql]]
