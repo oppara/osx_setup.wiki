@@ -11,7 +11,7 @@
 * [[go]]
 * [[postgresql]]
 * [[mysql]]
-* [[vagrant-plugin]]
+
 
 
 [gh-open](https://github.com/typester/gh-open)  
