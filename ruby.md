@@ -1,18 +1,11 @@
-## rbenv
+## anyenv + rbenv
 
-https://github.com/sstephenson/rbenv
 
 install
 
-    % brew install rbenv ruby-build
+    % anyenv install rbenv
+    % exec $SHELL -l
 
-~/.zshenv or ~/.bash_profile 
-```shellscript
-if test -x /usr/local/bin/rbenv; then
-    eval "$(rbenv init -)"
-    test -d "$HOME/.rbenv/bin" && PATH=$HOME/.rbenv/bin:$PATH
-fi
-```
 
 list all available versions
 
@@ -21,23 +14,19 @@ list all available versions
 install ruby
 
     % brew install rbenv ruby-build rbenv-bundler openssl
-    % CONFIGURE_OPTS="--with-openssl-dir=/usr/local --with-readline-dir=/usr/local --with-iconv-dir=/usr" rbenv install 2.2.5
-    % rbenv global 2.2.5
+    % CONFIGURE_OPTS="--with-openssl-dir=/usr/local --with-readline-dir=/usr/local --with-iconv-dir=/usr" \
+    rbenv install 2.4.2
+
+    % rbenv global 2.4.2
     % rbenv rehash
     % ruby -v
+    % rbenv versions
 
-
-## bundler
-
-    % brew install rbenv-bundler
-
-    % rbenv global 2.2.5       # gemをインストールするバージョンを指定
-    % gem install bundler
-    % rbenv rehash
 
 ## gems
 
-    % gem install bundler -no-ri --no-rdoc
+    % gem install bundler
+    % rbenv rehash
 
 
 * ansible_tools
