@@ -1,6 +1,5 @@
+    %  xcode-select --install
 
-
-* Xcode
 * GrowlNotify
 * [[homebrew]]
 * [[anyenv]]
