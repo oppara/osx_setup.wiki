@@ -1,12 +1,9 @@
-## plenv & perl-build
+## anyenv + rbenv
 
-https://github.com/tokuhirom/plenv
+install
 
-    % brew install plenv perl-build 
-
-To enable shims add to your profile:
-
-    if which plenv > /dev/null; then eval "$(plenv init -)"; fi
+    % anyenv install plenv
+    % exec $SHELL -l
 
 list all available versions
 
@@ -14,8 +11,10 @@ list all available versions
 
 install perl
 
-    % plenv install 5.18.0
-    % plenv global 5.18.0
+    % plenv install 5.26.1
+    % plenv global 5.26.1
     % plenv rehash
+    % perl -v
+    % plenv versions
  
     % plenv install-cpanm

@@ -13,7 +13,7 @@ list all available versions
 
 install ruby
 
-    % brew install rbenv ruby-build rbenv-bundler openssl
+    % brew install openssl
     % CONFIGURE_OPTS="--with-openssl-dir=/usr/local --with-readline-dir=/usr/local --with-iconv-dir=/usr" \
     rbenv install 2.4.2
 
