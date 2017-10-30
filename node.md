@@ -27,11 +27,11 @@ install node
     % npm i -g yarn
     % npm i -g eslint eslint-cli eslint_d
     % npm i -g eslint-config-airbnb eslint-plugin-import eslint-plugin-react eslint-plugin-jsx-a11y
-    % npm i -g hicat
     % npm i -g htmlhint
     % npm i -g js-beautify 
     % npm i -g jsonlint
-    % npm i -g grunt-cli 
+    % npm i -g grunt-cli
+    % npm i -g hicat 
 
 [textlint](https://github.com/textlint/textlint)
 
