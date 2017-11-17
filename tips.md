@@ -9,20 +9,27 @@
 
 ## キーリピート
 
-https://github.com/markandrewj/Karabiner-Elements/blob/391b860aa4e4091c2617024ef2afef4da75fcefe/examples/key_repeat.md
-
-    % defaults write -g InitialKeyRepeat -int 13 # normal minimum is 15 (225 ms)
-    % defaults write -g KeyRepeat -int 2 # normal minimum is 2 (30 ms)
-
-El Capitanの場合
+### High Sierra, El Capitan
 
     % defaults write NSGlobalDomain InitialKeyRepeat -int 12
     % defaults write NSGlobalDomain KeyRepeat -int 3
     % defaults write -g ApplePressAndHoldEnabled -bool false
 
-## QuickLookウィンドウ内のテキストを選択できるようにする
+現在の速度を表示
 
-    % defaults write com.apple.finder QLEnableTextSelection -bool TRUE; killall Finder
+    % defaults read -g KeyRepeat
+    % defaults read -g InitialKeyRepeat
+
+速度をデフォルトに戻す
+
+    % defaults delete -g KeyRepeat
+    % defaults delete -g InitialKeyRepeat
+
+
+### Sierra
+
+    % defaults write -g InitialKeyRepeat -int 13 # normal minimum is 15 (225 ms)
+    % defaults write -g KeyRepeat -int 2 # normal minimum is 2 (30 ms)
 
 ## Mailの添付ファイルプレビューをOFFにする
 
@@ -70,3 +77,8 @@ $ defaults -currentHost read > defaults_currentHost_aft.txt
 $ diff -uBb defaults_bef.txt defaults_aft.txt
 $ diff -uBb defaults_currentHost_bef.txt defaults_currentHost_aft.txt
 ```
+
+
+## QuickLookウィンドウ内のテキストを選択できるようにする
+
+    % defaults write com.apple.finder QLEnableTextSelection -bool TRUE; killall Finder
