@@ -1,3 +1,8 @@
+## Quick Lookのキャッシュクリアとリセット
+
+    % qlmanage -r cache
+    % qlmanage -r
+
 ## hostnameを変える
 
     % scutil --set HostName oppara-macbook
