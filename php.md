@@ -16,6 +16,11 @@ https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 % composer global show -s  
 ```
 
+```
+% composer global require phpstan/phpstan  
+% phpstan analyse src tests
+```
+
 ## vim
 
 関数辞書の書き出し
