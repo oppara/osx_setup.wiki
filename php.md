@@ -17,11 +17,10 @@ https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 ```
 
 ```
-% composer global require stecman/composer-bash-completion-plugin dev-master
 % composer global require hirak/prestissimo 
+% composer global require stecman/composer-bash-completion-plugin dev-master
 % composer global require squizlabs/php_codesniffer
 % composer global require phpunit/phpunit 
-% composer global require phpunit/phpunit-skeleton-generator
 % composer global require phpmd/phpmd 
 
 % composer global require phpstan/phpstan  
