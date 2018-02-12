@@ -33,7 +33,13 @@ install node
     % npm i -g grunt-cli
     % npm i -g hicat 
 
-[textlint](https://github.com/textlint/textlint)
+## yarn
+
+   % brew install yarn --without-node
+   # or
+   % brew install yarn
+
+## [textlint](https://github.com/textlint/textlint)
 
     % npm i -g textlint textlint-rule-max-ten 
     % npm i -g textlint-rule-preset-japanese textlint-rule-no-mix-dearu-desumasu
