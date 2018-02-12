@@ -35,9 +35,9 @@ install node
 
 ## yarn
 
-   % brew install yarn --without-node
-   # or
-   % brew install yarn
+    % brew install yarn --without-node
+    # or
+    % brew install yarn
 
 ## [textlint](https://github.com/textlint/textlint)
 
