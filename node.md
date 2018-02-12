@@ -4,7 +4,7 @@ http://nodejs.org/
 
 install
 
-    % anyenv install ndrbenv
+    % anyenv install ndenv
     % exec $SHELL -l
 
 list all available versions
