@@ -33,9 +33,7 @@ install node
     % npm i -g grunt-cli
     % npm i -g hicat 
 
-    % npm i -g mocha 
-    % npm i -g chai 
-    % npm i -g mocha-sinon 
+    % npm i -g mocha chai mocha-sinon 
 
 ## yarn
 
