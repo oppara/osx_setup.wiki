@@ -33,6 +33,10 @@ install node
     % npm i -g grunt-cli
     % npm i -g hicat 
 
+    % npm i -g mocha 
+    % npm i -g chai 
+    % npm i -g mocha-sinon 
+
 ## yarn
 
     % brew install yarn --without-node
