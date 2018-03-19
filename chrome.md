@@ -4,18 +4,18 @@
 
 ## extensions
 
-* [AdBlock] (https://chrome.google.com/webstore/detail/gighmmpiobklfepjocnamgkkbiglidom)
-* [BuiltWith Technology Profiler] (https://chrome.google.com/webstore/detail/dapjbgnjinbpoindlpdmhochffioedbn)
+* [AdBlock](https://chrome.google.com/webstore/detail/gighmmpiobklfepjocnamgkkbiglidom)
+* [BuiltWith Technology Profiler](https://chrome.google.com/webstore/detail/dapjbgnjinbpoindlpdmhochffioedbn)
 * [Clear Cache](https://chrome.google.com/webstore/detail/clear-cache/cppjkneekbjaeellbfkmgnhonkkjfpdn)
-* [Dev HTTP Client] (https://chrome.google.com/webstore/detail/aejoelaoggembcahagimdiliamlcdmfm)
-* [Octotree] (https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc?hl=ja)
-* [Pinboard Plus] (https://chrome.google.com/webstore/detail/mphdppdgoagghpmmhodmfajjlloijnbd)
-* [Pendule] (https://chrome.google.com/webstore/detail/gbkffbkamcejhkcaocmkdeiiccpmjfdi)
-* [SpellBook] (https://chrome.google.com/webstore/detail/ihckioenbbjedpocnnennnehjaacojil)
+* [Dev HTTP Client](https://chrome.google.com/webstore/detail/aejoelaoggembcahagimdiliamlcdmfm)
+* [Octotree](https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc?hl=ja)
+* [Pinboard Plus](https://chrome.google.com/webstore/detail/mphdppdgoagghpmmhodmfajjlloijnbd)
+* [Pendule](https://chrome.google.com/webstore/detail/gbkffbkamcejhkcaocmkdeiiccpmjfdi)
+* [SpellBook](https://chrome.google.com/webstore/detail/ihckioenbbjedpocnnennnehjaacojil)
 * [Tracking Token Stripper] (https://github.com/jparise/chrome-utm-stripper)
 * [User-Agent Switcher](https://chrome.google.com/webstore/detail/user-agent-switcher/ffhkkpnppgnfaobgihpdblnhmmbodake)
-* [Vichrome] (https://chrome.google.com/webstore/detail/gghkfhpblkcmlkmpcpgaajbbiikbhpdi)
-* [XPath Helper] (https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl)
+* [Vichrome](https://chrome.google.com/webstore/detail/gghkfhpblkcmlkmpcpgaajbbiikbhpdi)
+* [XPath Helper](https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl)
 * [JavaScript Tracker](https://chrome.google.com/webstore/detail/javascript-tracker/pdkjocgjcabjddpnefbdkdeadfancbgh/related)
 
 ----
