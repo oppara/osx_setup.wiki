@@ -16,6 +16,7 @@
 * [User-Agent Switcher](https://chrome.google.com/webstore/detail/user-agent-switcher/ffhkkpnppgnfaobgihpdblnhmmbodake)
 * [Vichrome] (https://chrome.google.com/webstore/detail/gghkfhpblkcmlkmpcpgaajbbiikbhpdi)
 * [XPath Helper] (https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl)
+* [JavaScript Tracker](https://chrome.google.com/webstore/detail/javascript-tracker/pdkjocgjcabjddpnefbdkdeadfancbgh/related)
 
 ----
 
