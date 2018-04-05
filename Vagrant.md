@@ -9,3 +9,11 @@
 
 windows only
 * [vagrant-winnfsd](https://github.com/winnfsd/vagrant-winnfsd)
+
+```ruby
+def install_plugin(plugin)
+  system "vagrant plugin install #{plugin}" unless Vagrant.has_plugin? plugin
+end
+
+install_plugin('dotenv')
+```
