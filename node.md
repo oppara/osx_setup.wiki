@@ -36,6 +36,8 @@ install node
 
     % npm i -g mocha
 
+    % npm i -g ngrok
+
 ## yarn
 
     % brew install yarn --without-node
