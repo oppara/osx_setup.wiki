@@ -2,6 +2,7 @@
 
 * GrowlNotify
 * [[homebrew]]
+* [[Vagrant]]
 * [[anyenv]]
 * [[perl]]
 * [[php]]
