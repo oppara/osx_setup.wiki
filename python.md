@@ -1,3 +1,22 @@
+## python3 + virtualenv
+
+```
+% brew install python3
+% python3 -V
+% which pip3
+% pip3 install virtualenv
+```
+```
+% mkdir path/to/dev && cd $_
+% virtualenv --python=/usr/local/bin/python3 --no-site-packages env
+
+% source env/bin/activate
+(env) % pip install boto3 
+(env) % pip freeze
+(env) % deactivate
+```
+
+
 ## anyenv + pyenv
 
 install
