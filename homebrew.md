@@ -5,7 +5,7 @@
 
 ## インストール
 
-    % ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"
+    % /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     % git clone git@github.com:oppara/dotfiles.git
     % cd dotfiles
     % brew bundle
