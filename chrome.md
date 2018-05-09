@@ -21,11 +21,12 @@
 - [Tag Assistant (by Google)](https://chrome.google.com/webstore/detail/kejbdjndbnbjgmefkgdddjlbokphdefk) 
 - [Tracking Token Stripper](https://chrome.google.com/webstore/detail/kcpnkledgcbobhkgimpbmejgockkplob) 
 - [Vimium](https://chrome.google.com/webstore/detail/dbepggeogbaibhgnhhndojpepiihcmeb) 
+- [Wiki Search for GitHub](https://chrome.google.com/webstore/detail/wiki-search-for-github/gdifdhnjmjaidbajhapmbcbnoocoeooc)
 - [XPath Helper](https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl)
 
 ----
 
-* [1Password](https://agilebits.com/onepassword)
+
 * [amazon-url-modifier](https://chrome.google.com/webstore/detail/amazon-url-modifier/ajhdkbkpmpojmimfcdhhepjoobmknkck)
 * [Empty New Tab Page](https://chrome.google.com/webstore/detail/dpjamkmjmigaoobjbekmfgabipmfilij)
 * [Evernote Web Clipper](https://chrome.google.com/webstore/detail/pioclpoplcdbaefihamjohnefbikjilc)
