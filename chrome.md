@@ -6,7 +6,8 @@
 
 
 - [AdBlock](https://chrome.google.com/webstore/detail/gighmmpiobklfepjocnamgkkbiglidom) 
-- [AMP Validator](https://chrome.google.com/webstore/detail/nmoffdblmcmgeicmolmhobpoocbbmknc) 
+- [AMP Validator](https://chrome.google.com/webstore/detail/nmoffdblmcmgeicmolmhobpoocbbmknc)
+- [Awesome Screenshot](https://chrome.google.com/webstore/detail/awesome-screenshot-screen/nlipoenfbbikpbjkfpfillcgkoblgpmj?hl=ja) 
 - [BuiltWith Technology Profiler](https://chrome.google.com/webstore/detail/dapjbgnjinbpoindlpdmhochffioedbn) 
 - [Clear Cache](https://chrome.google.com/webstore/detail/cppjkneekbjaeellbfkmgnhonkkjfpdn)
 - [Dev HTTP Client](https://chrome.google.com/webstore/detail/aejoelaoggembcahagimdiliamlcdmfm)
@@ -15,6 +16,7 @@
 - [Pendule](https://chrome.google.com/webstore/detail/gbkffbkamcejhkcaocmkdeiiccpmjfdi) 
 - [Pinboard Plus](https://chrome.google.com/webstore/detail/mphdppdgoagghpmmhodmfajjlloijnbd)
 - [Pinput for Pinboard](https://chrome.google.com/webstore/detail/dpbpmblpmphlphljmcahiifjcmcdpjna) 
+- [QR Code Extension](https://chrome.google.com/webstore/detail/the-qr-code-extension/oijdcdmnjjgnnhgljmhkjlablaejfeeb)
 - [SpellBook](https://chrome.google.com/webstore/detail/ihckioenbbjedpocnnennnehjaacojil) 
 - [Tag Assistant (by Google)](https://chrome.google.com/webstore/detail/kejbdjndbnbjgmefkgdddjlbokphdefk) 
 - [Tracking Token Stripper](https://chrome.google.com/webstore/detail/kcpnkledgcbobhkgimpbmejgockkplob) 
