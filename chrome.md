@@ -26,22 +26,10 @@
 
 ----
 
-
-* [amazon-url-modifier](https://chrome.google.com/webstore/detail/amazon-url-modifier/ajhdkbkpmpojmimfcdhhepjoobmknkck)
+* [Long Descriptions in Context Menu](https://chrome.google.com/webstore/detail/long-descriptions-in-cont/ohbmencljkleiedahijfkagnmmhbilgp)
 * [Empty New Tab Page](https://chrome.google.com/webstore/detail/dpjamkmjmigaoobjbekmfgabipmfilij)
-* [Evernote Web Clipper](https://chrome.google.com/webstore/detail/pioclpoplcdbaefihamjohnefbikjilc)
-* [Figure it Out](https://chrome.google.com/webstore/detail/lialghmkggocekkpjbnoacohodmckfke)
-* [FireMobileSimulator](https://chrome.google.com/webstore/detail/mkihbloiacgiofaejgagokalpeflnmbe)
-* [Google ドキュメント](https://chrome.google.com/webstore/detail/aohghmighlieiainnegkcijnfilokake)
-* [Image Properties Context Menu](https://chrome.google.com/webstore/detail/khagclindddokccfbmfmckaflngbmpon)
-* [Instapaper](https://chrome.google.com/webstore/detail/pjalnmnmioafeenidfbjkghaglaenjbp)
 * [OneTab](https://chrome.google.com/webstore/detail/chphlpgkkbolifaimnlloiipkdnihall)
-* [SimpleClear](https://chrome.google.com/webstore/detail/dpbboilcojikdnfpponljmiohnhdjcaj)
-* [SPDY indicator](https://chrome.google.com/webstore/detail/mpbpobfflnpcgagjijhmgnchggcjblin)
-* [ThunderCloud (iCloud tabs)](https://chrome.google.com/webstore/detail/kdjbkjcmgedoelefbopcifaffcdbehlc)
-* [Unburner](https://chrome.google.com/webstore/detail/nffehaffffkpgiloohpklpanbfhnkocb)
 * [Flavoured Favicon](https://chrome.google.com/webstore/detail/flavoured-favicon/dlegfippiljfbacmikdigaimfngdibgh)
-* [拡張機能Twitter へ投稿](https://chrome.google.com/webstore/detail/twitter-%E3%81%B8%E6%8A%95%E7%A8%BF/pglpbgopppkkipfmpilgpfjifnigkbmj?hl=ja&authuser=1)
 * [LTTM](https://chrome.google.com/webstore/detail/lttm/jdidcgkdggndpodjbipodfefnpgjooeh)
 * [Sourcegraph](https://chrome.google.com/webstore/detail/sourcegraph/dgjhfomjieaadpoljlnidmbgkdffpack?hl=en)
 
