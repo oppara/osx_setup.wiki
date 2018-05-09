@@ -3,23 +3,23 @@
 * [Black & white theme](https://chrome.google.com/webstore/detail/black-white-theme/fmohofkmppcgglcmlccpbokkkefigipi?hl=ja)
 
 ## extensions
-* [Share Extensions](https://chrome.google.com/webstore/detail/share-extensions/chdafcbnfkfenoeejpaeenpdamhmalhe)
 
----
 
-* [AdBlock](https://chrome.google.com/webstore/detail/gighmmpiobklfepjocnamgkkbiglidom)
-* [BuiltWith Technology Profiler](https://chrome.google.com/webstore/detail/dapjbgnjinbpoindlpdmhochffioedbn)
-* [Clear Cache](https://chrome.google.com/webstore/detail/clear-cache/cppjkneekbjaeellbfkmgnhonkkjfpdn)
-* [Dev HTTP Client](https://chrome.google.com/webstore/detail/aejoelaoggembcahagimdiliamlcdmfm)
-* [Octotree](https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc?hl=ja)
-* [Pinboard Plus](https://chrome.google.com/webstore/detail/mphdppdgoagghpmmhodmfajjlloijnbd)
-* [Pendule](https://chrome.google.com/webstore/detail/gbkffbkamcejhkcaocmkdeiiccpmjfdi)
-* [SpellBook](https://chrome.google.com/webstore/detail/ihckioenbbjedpocnnennnehjaacojil)
-* [Tracking Token Stripper](https://github.com/jparise/chrome-utm-stripper)
-* [User-Agent Switcher](https://chrome.google.com/webstore/detail/user-agent-switcher/ffhkkpnppgnfaobgihpdblnhmmbodake)
-* [Vichrome](https://chrome.google.com/webstore/detail/gghkfhpblkcmlkmpcpgaajbbiikbhpdi)
-* [XPath Helper](https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl)
-* [JavaScript Tracker](https://chrome.google.com/webstore/detail/javascript-tracker/pdkjocgjcabjddpnefbdkdeadfancbgh/related)
+- [AdBlock](https://chrome.google.com/webstore/detail/gighmmpiobklfepjocnamgkkbiglidom) 
+- [AMP Validator](https://chrome.google.com/webstore/detail/nmoffdblmcmgeicmolmhobpoocbbmknc) 
+- [BuiltWith Technology Profiler](https://chrome.google.com/webstore/detail/dapjbgnjinbpoindlpdmhochffioedbn) 
+- [Clear Cache](https://chrome.google.com/webstore/detail/cppjkneekbjaeellbfkmgnhonkkjfpdn)
+- [Dev HTTP Client](https://chrome.google.com/webstore/detail/aejoelaoggembcahagimdiliamlcdmfm)
+- [JavaScript Tracker](https://chrome.google.com/webstore/detail/javascript-tracker/pdkjocgjcabjddpnefbdkdeadfancbgh/related)
+- [Octotree](https://chrome.google.com/webstore/detail/bkhaagjahfmjljalopjnoealnfndnagc) 
+- [Pendule](https://chrome.google.com/webstore/detail/gbkffbkamcejhkcaocmkdeiiccpmjfdi) 
+- [Pinboard Plus](https://chrome.google.com/webstore/detail/mphdppdgoagghpmmhodmfajjlloijnbd)
+- [Pinput for Pinboard](https://chrome.google.com/webstore/detail/dpbpmblpmphlphljmcahiifjcmcdpjna) 
+- [SpellBook](https://chrome.google.com/webstore/detail/ihckioenbbjedpocnnennnehjaacojil) 
+- [Tag Assistant (by Google)](https://chrome.google.com/webstore/detail/kejbdjndbnbjgmefkgdddjlbokphdefk) 
+- [Tracking Token Stripper](https://chrome.google.com/webstore/detail/kcpnkledgcbobhkgimpbmejgockkplob) 
+- [Vimium](https://chrome.google.com/webstore/detail/dbepggeogbaibhgnhhndojpepiihcmeb) 
+- [XPath Helper](https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl)
 
 ----
 
@@ -42,4 +42,7 @@
 * [LTTM](https://chrome.google.com/webstore/detail/lttm/jdidcgkdggndpodjbipodfefnpgjooeh)
 * [Sourcegraph](https://chrome.google.com/webstore/detail/sourcegraph/dgjhfomjieaadpoljlnidmbgkdffpack?hl=en)
 
-![ミサワ](http://jigokuno.img.jugem.jp/20100629_1861572.gif) 
+---
+
+* [Share Extensions](https://chrome.google.com/webstore/detail/share-extensions/chdafcbnfkfenoeejpaeenpdamhmalhe)
+
