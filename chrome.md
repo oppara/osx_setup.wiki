@@ -3,6 +3,9 @@
 * [Black & white theme](https://chrome.google.com/webstore/detail/black-white-theme/fmohofkmppcgglcmlccpbokkkefigipi?hl=ja)
 
 ## extensions
+* [Share Extensions](https://chrome.google.com/webstore/detail/share-extensions/chdafcbnfkfenoeejpaeenpdamhmalhe)
+
+---
 
 * [AdBlock](https://chrome.google.com/webstore/detail/gighmmpiobklfepjocnamgkkbiglidom)
 * [BuiltWith Technology Profiler](https://chrome.google.com/webstore/detail/dapjbgnjinbpoindlpdmhochffioedbn)
