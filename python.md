@@ -19,6 +19,8 @@
 
 ## anyenv + pyenv
 
+[2018年のPythonプロジェクトのはじめかた](https://qiita.com/sl2/items/1e503952b9506a0539ea)
+
 install
 
     % anyenv install pyenv
