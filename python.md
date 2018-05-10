@@ -1,3 +1,10 @@
+```
+% brew install python3
+% python3 -V
+% pip3 install yamllint
+```
+
+
 ## python3 + virtualenv
 
 ```
@@ -44,6 +51,4 @@ install python
     % python --version
     % pyenv versions
 
-```
-% pip3 install yamllint
-```
+
