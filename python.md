@@ -45,5 +45,5 @@ install python
     % pyenv versions
 
 ```
-% pip install yamllint
+% pip3 install yamllint
 ```
