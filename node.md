@@ -28,7 +28,7 @@ install node
     eslint-config-airbnb eslint-plugin-import eslint-plugin-node \
     eslint-plugin-react eslint-plugin-jsx-a11y
     
-    % npm i -g eslint-plugin-vue
+    % npm i -g eslint-plugin-vue vue-eslint-parser
 
     % npm i -g htmlhint
     % npm i -g js-beautify 
