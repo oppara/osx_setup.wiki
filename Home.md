@@ -2,7 +2,7 @@
 
 * [[app]]
 * [[dev]]
-* [[tips]]
+* [[defaults]]
 
 # 環境設定
 
