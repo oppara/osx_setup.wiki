@@ -12,7 +12,7 @@
 ### High Sierra, El Capitan
 
     % defaults write NSGlobalDomain InitialKeyRepeat -int 12
-    % defaults write NSGlobalDomain KeyRepeat -int 3
+    % defaults write NSGlobalDomain KeyRepeat -int 1
     % defaults write -g ApplePressAndHoldEnabled -bool false
 
 現在の速度を表示
