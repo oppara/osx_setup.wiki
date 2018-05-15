@@ -22,6 +22,7 @@ https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 % composer global require squizlabs/php_codesniffer
 % composer global require phpunit/phpunit 
 % composer global require phpmd/phpmd 
+% composer global require phpdocumentor/phpdocumentor
 
 % composer global require phpstan/phpstan  
 % phpstan analyse src tests
