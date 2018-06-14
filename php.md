@@ -36,6 +36,7 @@ https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 ```
 % composer global require fig-r/psr2r-sniffer
 % ln -s $HOME/.composer/vendor/fig-r/psr2r-sniffer/PSR2R $HOME/.composer/vendor/squizlabs/php_codesniffer/src/Standards/. 
+% phpcs -i 
 % phpcs --standard=PSR2R -e 
 ```
 
