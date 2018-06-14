@@ -39,7 +39,10 @@ https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 % phpcs -i 
 % phpcs --standard=PSR2R -e 
 
-% phpcs -p --colors --standard=PSR2R /path/to/target
+namespace関連のチェック
+% phpcs -p --colors --standard=PSR2R \
+    --sniffs=PSR2R.Namespaces.UnusedUseStatement,PSR2R.Namespaces.UseInAlphabeticalOrder \
+    /path/to/target
 ```
 
 
