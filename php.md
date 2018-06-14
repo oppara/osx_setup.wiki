@@ -38,6 +38,8 @@ https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 % ln -s $HOME/.composer/vendor/fig-r/psr2r-sniffer/PSR2R $HOME/.composer/vendor/squizlabs/php_codesniffer/src/Standards/. 
 % phpcs -i 
 % phpcs --standard=PSR2R -e 
+
+% phpcs -p --colors --standard=PSR2R /path/to/target
 ```
 
 
