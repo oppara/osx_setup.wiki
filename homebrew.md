@@ -8,7 +8,7 @@
     % /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     % git clone git@github.com:oppara/dotfiles.git
     % cd dotfiles
-    % sudo xcode-select --switch /Library/Developer/CommandLineTools
+    % sudo xcode-select --switch /Applications/Xcode.app
     % brew bundle
 
 
