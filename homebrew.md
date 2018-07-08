@@ -8,9 +8,10 @@
     % /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     % git clone git@github.com:oppara/dotfiles.git
     % cd dotfiles
+    % sudo xcode-select --switch /Library/Developer/CommandLineTools
     % brew bundle
 
-[brew-file: Brewfileを扱うbrewallを改名した](http://rcmdnk.github.io/blog/2014/08/26/computer-mac-homebrew/)
+
 
 ## GCCで困った場合
     % brew tap homebrew/versions 
@@ -42,4 +43,3 @@
 
     % sudo ln -s /usr/bin/g++ /usr/bin/g++-4.2
     % sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2
-
