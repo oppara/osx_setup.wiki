@@ -5,13 +5,13 @@
 
 ## インストール
 
+    $ sudo xcode-select --switch /Applications/Xcode.app
     $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     $ SRC=$HOME/src/github.com/oppara 
     $ mkdir -p $SRC 
     $ cd $SRC 
-    $ git clone git@github.com:oppara/dotfiles.git 
-    $ cd dotfiles
-    $ sudo xcode-select --switch /Applications/Xcode.app
+    $ git clone git@github.com:oppara/osx_setup.git 
+    $ cd osx_setup
     $ export HOMEBREW_CASK_OPTS="--appdir=/Applications" 
     $ brew bundle
 
