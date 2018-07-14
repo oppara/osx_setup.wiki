@@ -28,10 +28,10 @@ install ruby
     % gem install bundler
     % rbenv rehash
 
-
-* ansible_tools
 * capistrano
 * serverspec
+* ansible_tools
+
 * pit
 * middleman
 * chef
