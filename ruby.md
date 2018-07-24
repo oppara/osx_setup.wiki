@@ -30,6 +30,7 @@ install ruby
 
 * capistrano
 * serverspec
+* highline
 * ansible_tools
 
 
