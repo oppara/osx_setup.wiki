@@ -11,6 +11,8 @@ https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 ## composer
 
 ```
+% curl --silent --show-error https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
+
 % composer selfupdate
 % composer global update
 % composer global show -s  
