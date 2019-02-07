@@ -26,7 +26,9 @@ install node
 
     % npm i -g eslint eslint-cli eslint_d \
     eslint-config-airbnb eslint-plugin-import eslint-plugin-node \
-    eslint-plugin-react eslint-plugin-jsx-a11y
+    eslint-plugin-react eslint-plugin-jsx-a11y \
+    @typescript-eslint/parser
+
     
     % npm i -g eslint-plugin-vue vue-eslint-parser
 
