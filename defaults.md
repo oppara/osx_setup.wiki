@@ -15,6 +15,12 @@
     % defaults write NSGlobalDomain KeyRepeat -int 1
     % defaults write -g ApplePressAndHoldEnabled -bool false
 
+### Sierra
+
+
+    % defaults write -g InitialKeyRepeat -int 12 # normal minimum is 15 (225 ms)
+    % defaults write -g KeyRepeat -int 1 # normal minimum is 2 (30 ms)
+
 現在の速度を表示
 
     % defaults read -g KeyRepeat
@@ -26,10 +32,6 @@
     % defaults delete -g InitialKeyRepeat
 
 
-### Sierra
-
-    % defaults write -g InitialKeyRepeat -int 13 # normal minimum is 15 (225 ms)
-    % defaults write -g KeyRepeat -int 2 # normal minimum is 2 (30 ms)
 
 ## Mailの添付ファイルプレビューをOFFにする
 
