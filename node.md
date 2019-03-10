@@ -25,7 +25,6 @@ install node
 % ndenv versions
 ```
 
-
 ## npm
 
 ```
@@ -63,6 +62,7 @@ install node
 ```
 
 .eslintrc
+
 ```json
   "env": {
     "es6": true
@@ -83,6 +83,19 @@ install node
 }
 ```
 
+### Stylelint
+
+```
+% npm i -g stylelint \
+    stylelint-config-standard
+```
+
+.stylelintrc
+
+```yaml
+extends: stylelint-config-standard
+# vim: expandtab ft=yaml
+```
 
 ### Other
 
@@ -90,7 +103,7 @@ install node
 % npm i -g htmlhint
 % npm i -g jsonlint
 % npm i -g grunt-cli
-% npm i -g hicat 
+% npm i -g hicat
 
 % npm i -g mocha
 
@@ -109,8 +122,7 @@ install node
 ## [textlint](https://github.com/textlint/textlint)
 
 ```
-% npm i -g textlint textlint-rule-max-ten 
+% npm i -g textlint textlint-rule-max-ten
 % npm i -g textlint-rule-preset-japanese textlint-rule-no-mix-dearu-desumasu
 % npm i -g textlint-rule-spellcheck-tech-word textlint-rule-prh
 ```
-
