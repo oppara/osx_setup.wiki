@@ -1,10 +1,14 @@
 ## Web Search
 
-alc
+### alc
+
+http://eow.alc.co.jp/search?q={query}
 
     alfred://customsearch/alc/alc/utf8/nospace/http%3A%2F%2Feow.alc.co.jp%2Fsearch%3Fq%3D%7Bquery%7D
 
-pinborad
+### pinborad
+
+https://pinboard.in/u:oppara/t:{query}
 
     alfred://customsearch/pinboard/pin/utf8/nospace/https%3A%2F%2Fpinboard.in%2Fu%3Aoppara%2Ft%3A%7Bquery%7D
 
