@@ -18,8 +18,8 @@ list all available versions
 install node
 
 ```
-% nodenv install v8.8.1
-% nodenv global v8.8.1
+% nodenv install 11.15.0
+% nodenv global 11.15.0
 % nodenv rehash
 % node --version
 % nodenv versions
