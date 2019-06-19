@@ -5,24 +5,24 @@ http://nodejs.org/
 install
 
 ```
-% anyenv install ndenv
+% anyenv install nodenv
 % exec $SHELL -l
 ```
 
 list all available versions
 
 ```
-% ndenv install -l
+% nodenv install -l
 ```
 
 install node
 
 ```
-% ndenv install v8.8.1
-% ndenv global v8.8.1
-% ndenv rehash
+% nodenv install v8.8.1
+% nodenv global v8.8.1
+% nodenv rehash
 % node --version
-% ndenv versions
+% nodenv versions
 ```
 
 ## npm
