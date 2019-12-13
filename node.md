@@ -100,15 +100,11 @@ extends: stylelint-config-standard
 ### Other
 
 ```
-% npm i -g htmlhint
-% npm i -g jsonlint
-% npm i -g grunt-cli
-% npm i -g hicat
-
-% npm i -g mocha
-
-% npm i -g ngrok
-
+% npm i -g htmlhint \
+  jsonlint \
+  hicat \
+  mocha \
+  ngrok
 ```
 
 ## yarn
