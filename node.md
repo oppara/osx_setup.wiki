@@ -122,7 +122,24 @@ extends: stylelint-config-standard
 ## [textlint](https://github.com/textlint/textlint)
 
 ```
-% npm i -g textlint textlint-rule-max-ten
-% npm i -g textlint-rule-preset-japanese textlint-rule-no-mix-dearu-desumasu
-% npm i -g textlint-rule-spellcheck-tech-word textlint-rule-prh
+% npm i -g textlint \
+  textlint-rule-preset-japanese \
+  textlint-rule-preset-ja-spacing \
+  textlint-rule-spellcheck-tech-word \ 
+  textlint-rule-no-mix-dearu-desumasu \
+  prh \
+  textlint-rule-prh \
+  textlint-rule-max-ten \
+  textlint-rule-ja-no-abusage \
+  textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet \
+  @textlint-ja/textlint-rule-no-insert-dropping-sa \
+  textlint-rule-ja-unnatural-alphabet \
+  textlint-rule-ja-hiragana-hojodoushi \
+  textlint-rule-ja-hiragana-fukushi \
+  textlint-rule-ja-no-mixed-period \
+  textlint-rule-no-doubled-conjunction \
+  textlint-rule-no-doubled-conjunctive-particle-ga \
+  textlint-rule-no-dropping-the-ra \
+  textlint-rule-no-double-negative-ja \
+  textlint-rule-no-hankaku-kana 
 ```
