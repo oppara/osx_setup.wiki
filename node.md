@@ -119,12 +119,12 @@ extends: stylelint-config-standard
 
 ```
 % npm i -g textlint \
+  prh \
+  textlint-rule-prh \
   textlint-rule-preset-japanese \
   textlint-rule-preset-ja-spacing \
   textlint-rule-spellcheck-tech-word \ 
   textlint-rule-no-mix-dearu-desumasu \
-  prh \
-  textlint-rule-prh \
   textlint-rule-max-ten \
   textlint-rule-ja-no-abusage \
   textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet \
