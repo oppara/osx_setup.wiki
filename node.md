@@ -104,7 +104,7 @@ extends: stylelint-config-standard
   jsonlint \
   hicat \
   mocha \
-  ngrok
+  fixpack
 ```
 
 ## yarn
