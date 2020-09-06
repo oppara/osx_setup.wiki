@@ -79,6 +79,10 @@
 * 「拡張子を変更する前に警告を表示」チェックをはずす
 * 検索実行時：現在のフォルダを検索
 
+# Mail
+
+* [apparition47/MailTrackerBlocker: An email tracker, read receipt and spy pixel blocker plugin for macOS Apple Mail.](https://github.com/apparition47/MailTrackerBlocker)
+
 
 
 
