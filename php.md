@@ -28,6 +28,11 @@ https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 % composer global require phpstan/phpstan  
 % phpstan analyse src tests
 ```
+
+## PHP-CS-Fixer
+
+[PHP-CS-Fixer Configurator](https://mlocati.github.io/php-cs-fixer-configurator/)
+
 ## phpcs
 
 [php-fig-rectified/psr2r-sniffer](https://github.com/php-fig-rectified/psr2r-sniffer)
