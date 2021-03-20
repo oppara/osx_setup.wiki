@@ -139,3 +139,9 @@ extends: stylelint-config-standard
   textlint-rule-no-double-negative-ja \
   textlint-rule-no-hankaku-kana 
 ```
+
+## Vue
+
+```
+% npm install -g @vue/cli @vue/cli-service-global 
+```
