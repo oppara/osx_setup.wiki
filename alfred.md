@@ -25,10 +25,9 @@ alfred://customsearch/DeepL%E7%BF%BB%E8%A8%B3%EF%BC%88%E5%92%8C%E8%8B%B1%EF%BC%8
 
 ## Alfred Workflow
 
-
+- [spamwax/alfred-pinboard-rs: Alfred Workflow for Pinboard (Rust)](https://github.com/spamwax/alfred-pinboard-rs)
 - [Google Translate](https://github.com/thomashempel/AlfredGoogleTranslateWorkflow)
 http://blog.mah-lab.com/2014/05/31/realtime-translation-alfred-workflow/
-- [alfred-pinboard](https://github.com/eknkc/alfred-pinboard)
 - [dash](https://github.com/Kapeli/Dash-Alfred-Workflow)
 - [alfred-github-workflow](https://github.com/gharlan/alfred-github-workflow)
 - [reminders](http://www.packal.org/workflow/reminders)
