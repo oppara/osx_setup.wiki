@@ -16,11 +16,11 @@ https://pinboard.in/u:oppara/t:{query}
 
 英和
 ```
-alfred://customsearch/DeepL%E7%BF%BB%E8%A8%B3%EF%BC%88%E8%8B%B1%E5%92%8C%EF%BC%89/tre/utf8/nospace/https%3A%2F%2Fwww.deepl.com%2Fja%2Ftranslator%23en%2Fja%2F%7Bquery%7D
+alfred://customsearch/DeepL%E7%BF%BB%E8%A8%B3%EF%BC%88%E8%8B%B1%E5%92%8C%EF%BC%89/dle/utf8/nospace/https%3A%2F%2Fwww.deepl.com%2Fja%2Ftranslator%23en%2Fja%2F%7Bquery%7D
 ```
 和英
 ```
-alfred://customsearch/DeepL%E7%BF%BB%E8%A8%B3%EF%BC%88%E5%92%8C%E8%8B%B1%EF%BC%89/trj/utf8/nospace/https%3A%2F%2Fwww.deepl.com%2Fja%2Ftranslator%23ja%2Fen%2F%7Bquery%7D
+alfred://customsearch/DeepL%E7%BF%BB%E8%A8%B3%EF%BC%88%E5%92%8C%E8%8B%B1%EF%BC%89/dlj/utf8/nospace/https%3A%2F%2Fwww.deepl.com%2Fja%2Ftranslator%23ja%2Fen%2F%7Bquery%7D
 ```
 
 ## Alfred Workflow
