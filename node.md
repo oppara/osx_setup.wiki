@@ -37,6 +37,12 @@ install node
 % npm up -g
 ```
 
+### [commitizen/cz-cli](https://github.com/commitizen/cz-cli)
+
+```
+% npm install -g commitizen
+```
+
 ### Eslint
 
 ```
