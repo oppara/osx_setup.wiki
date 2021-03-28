@@ -41,6 +41,13 @@ install node
 
 ```
 % npm install -g commitizen
+% npm install -g cz-conventional-changelog
+```
+
+~/.czrc
+
+```
+{ "path": "cz-conventional-changelog" }
 ```
 
 ### Eslint
