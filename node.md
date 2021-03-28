@@ -56,31 +56,21 @@ install node
 ### Prettier
 
 ```
-% npm i -g prettier \
-    eslint-config-prettier \
-    eslint-plugin-prettier
+% npm install --save-dev --save-exact prettier
 ```
 
-.eslintrc
+.prettierrc  
 
-```json
-  "env": {
-    "es6": true
-  },
-  "extends": [
-    "eslint:recommended",
-    "plugin:prettier/recommended"
-  ],
-  "rules": {
-    "prettier/prettier": [
-      "error",
-      {
-        "singleQuote": true,
-        "trailingComma": "es5"
-      }
-    ]
-  }
-}
+```yaml
+singleQuote = true
+```
+
+.prettierignore 
+
+```
+node_modules
+package.json
+package-lock.json
 ```
 
 ### Stylelint
