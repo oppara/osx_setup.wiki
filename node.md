@@ -40,8 +40,7 @@ install node
 ### [commitizen/cz-cli](https://github.com/commitizen/cz-cli)
 
 ```
-% npm install -g commitizen
-% npm install -g cz-conventional-changelog
+% npm install -g commitizen cz-conventional-changelog
 ```
 
 ~/.czrc
