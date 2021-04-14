@@ -37,16 +37,16 @@ install node
 % npm up -g
 ```
 
-### [commitizen/cz-cli](https://github.com/commitizen/cz-cli)
+### [ngryman/cz-emoji: Commitizen adapter formatting commit messages using emojis.](https://github.com/ngryman/cz-emoji)
 
 ```
-% npm install -g commitizen cz-conventional-changelog
+% npm install --global cz-emoji
 ```
 
 ~/.czrc
 
 ```
-{ "path": "cz-conventional-changelog" }
+{ "path": "cz-emoji" }
 ```
 
 ### Eslint
