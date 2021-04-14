@@ -1,31 +1,17 @@
 https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 
-## php
 
-[PHP 5.6/5.5/5.4/5.3 for OS X 10.6/10.7/10.8/10.9/10.10 as binary package](http://php-osx.liip.ch/)
-
-    % curl -s https://php-osx.liip.ch/install.sh | bash -s 7.2
-    % sudo  sh -c "echo 'date.timezone = Asia/Tokyo' > /usr/local/php5/php.d/99-my.ini"
-    % export PATH=/usr/local/php5/bin:$PATH
-
-## composer
+## [Composer](https://getcomposer.org/)
 
 ```
-% curl --silent --show-error https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
-
 % composer selfupdate
 % composer global update
 % composer global show -s  
 ```
 
-```
-% composer global require stecman/composer-bash-completion-plugin dev-master
-% composer global require squizlabs/php_codesniffer
-% composer global require friendsofphp/php-cs-fixer
-% composer global require phpunit/phpunit 
-% composer global require phpmd/phpmd 
-% composer global require phpstan/phpstan  
+## [PHPStan](https://github.com/phpstan/phpstan)
 
+```
 % phpstan analyse src tests
 ```
 
