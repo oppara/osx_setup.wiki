@@ -1,5 +1,6 @@
 https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 
+[macOS 11.0 Big Sur Apache Setup: Multiple PHP Versions | Grav CMS](https://getgrav.org/blog/macos-bigsur-apache-multiple-php-versions)
 
 ## [Composer](https://getcomposer.org/)
 
