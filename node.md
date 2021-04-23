@@ -37,6 +37,17 @@ install node
 % npm up -g
 ```
 
+### npm-check-updates
+
+```
+% npm i -g npm-check-updates
+% npm update -g npm-check-updates
+```
+
+```
+% ncu -u
+```
+
 ### [ngryman/cz-emoji: Commitizen adapter formatting commit messages using emojis.](https://github.com/ngryman/cz-emoji)
 
 ```
