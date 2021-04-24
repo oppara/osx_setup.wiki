@@ -23,6 +23,17 @@ alfred://customsearch/DeepL%E7%BF%BB%E8%A8%B3%EF%BC%88%E8%8B%B1%E5%92%8C%EF%BC%8
 alfred://customsearch/DeepL%E7%BF%BB%E8%A8%B3%EF%BC%88%E5%92%8C%E8%8B%B1%EF%BC%89/dlj/utf8/nospace/https%3A%2F%2Fwww.deepl.com%2Fja%2Ftranslator%23ja%2Fen%2F%7Bquery%7D
 ```
 
+### Google 翻訳
+
+英和
+```
+alfred://customsearch/Google%20%E7%BF%BB%E8%A8%B3/gte/utf8/nospace/https%3A%2F%2Ftranslate.google.com%2F%3Fsl%3Den%26tl%3Dja%26text%3D%7Bquery%7D
+```
+和英
+```
+alfred://customsearch/Google%20%E7%BF%BB%E8%A8%B3%EF%BC%88%E5%92%8C%E8%8B%B1%EF%BC%89/gtj/utf8/nospace/https%3A%2F%2Ftranslate.google.com%2F%3Fsl%3Dja%26tl%3Den%26text%3D%7Bquery%7D
+```
+
 ## Alfred Workflow
 
 - [spamwax/alfred-pinboard-rs: Alfred Workflow for Pinboard (Rust)](https://github.com/spamwax/alfred-pinboard-rs)
