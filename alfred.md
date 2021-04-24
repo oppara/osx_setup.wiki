@@ -39,10 +39,10 @@ alfred://customsearch/Google%20%E7%BF%BB%E8%A8%B3%EF%BC%88%E5%92%8C%E8%8B%B1%EF%
 - [spamwax/alfred-pinboard-rs: Alfred Workflow for Pinboard (Rust)](https://github.com/spamwax/alfred-pinboard-rs)
 - [crispgm/alfred-markdown-table: Generate Markdown Table with Alfred Workflow](https://github.com/crispgm/alfred-markdown-table)
 - [surrealroad/alfred-reminders: Manages reminders in Reminders.app](https://github.com/surrealroad/alfred-reminders)
+- [g1eny0ung/Alfred-Colors-workflow: hex <=> rgb <=> hsl](https://github.com/g1eny0ung/Alfred-Colors-workflow)
 
 - [Google Translate](https://github.com/thomashempel/AlfredGoogleTranslateWorkflow)
 http://blog.mah-lab.com/2014/05/31/realtime-translation-alfred-workflow/
 - [dash](https://github.com/Kapeli/Dash-Alfred-Workflow)
 - [alfred-github-workflow](https://github.com/gharlan/alfred-github-workflow)
-- [colors](http://www.packal.org/workflow/colors)
 - [tweet](http://dferg.us/alfredtweet-2/)
