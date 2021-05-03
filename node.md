@@ -44,6 +44,8 @@ install node
 ```
 % npm i -g npm-check-updates
 % npm up -g npm-check-updates
+
+% tsc -v
 ```
 
 使い方
