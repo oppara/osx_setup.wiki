@@ -37,18 +37,35 @@ install node
 % npm up -g
 ```
 
-### npm-check-updates
+## npm-check-updates
+
+`package.json` に書かれている npm のバージョンを、一括で最新に書き変える。
 
 ```
 % npm i -g npm-check-updates
-% npm update -g npm-check-updates
+% npm up -g npm-check-updates
 ```
 
+使い方
+
+dry-run
+```
+% ncu
+```
+
+実際に書き換える
 ```
 % ncu -u
 ```
 
-### [ngryman/cz-emoji: Commitizen adapter formatting commit messages using emojis.](https://github.com/ngryman/cz-emoji)
+## TypeScript
+
+```
+% npm i -g typescript
+% npm up -g typescript
+```
+
+## [ngryman/cz-emoji: Commitizen adapter formatting commit messages using emojis.](https://github.com/ngryman/cz-emoji)
 
 ```
 % npm install --global cz-emoji
@@ -60,7 +77,7 @@ install node
 { "path": "cz-emoji" }
 ```
 
-### Eslint
+## Eslint
 
 ```
 % npm i -g eslint \
@@ -76,7 +93,7 @@ install node
     @typescript-eslint/parser
 ```
 
-### Prettier
+## Prettier
 
 ```
 % npm install --save-dev --save-exact prettier
@@ -96,7 +113,7 @@ package.json
 package-lock.json
 ```
 
-### Stylelint
+## Stylelint
 
 ```
 % npm i -g stylelint \
@@ -110,7 +127,7 @@ extends: stylelint-config-standard
 # vim: expandtab ft=yaml
 ```
 
-### Other
+## Other
 
 ```
 % npm i -g htmlhint \
