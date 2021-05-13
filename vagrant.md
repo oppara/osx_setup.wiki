@@ -3,12 +3,10 @@
 ## plugin
 
 * [dotenv](https://github.com/bkeepers/dotenv)
-* [vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest)
+* [vagrant-share](https://www.vagrantup.com/docs/share)
 
-
-windows only
-* [vagrant-winnfsd](https://github.com/winnfsd/vagrant-winnfsd)
+### install plugin
 
 ```ruby
 def install_plugin(plugin)
@@ -16,4 +14,14 @@ def install_plugin(plugin)
 end
 
 install_plugin('dotenv')
+```
+
+## synced_folder
+
+```ruby
+  if RUBY_PLATFORM =~ /darwin/
+    config.vm.synced_folder ".", "/path/to/target", type: "nfs", :mount_options => ["noatime", "vers=3", "udp", "nolock"]
+  else
+    config.vm.synced_folder ".", "/path/to/target"
+  end
 ```
