@@ -70,7 +70,7 @@ dry-run
 ## [ngryman/cz-emoji: Commitizen adapter formatting commit messages using emojis.](https://github.com/ngryman/cz-emoji)
 
 ```
-% npm install --global cz-emoji
+% npm i -g commitizen cz-emoji
 ```
 
 ~/.czrc
