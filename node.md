@@ -152,24 +152,32 @@ extends: stylelint-config-standard
 ```
 % npm i -g textlint \
   prh \
-  textlint-rule-prh \
-  textlint-rule-preset-japanese \
-  textlint-rule-preset-ja-spacing \
-  textlint-rule-spellcheck-tech-word \ 
-  textlint-rule-no-mix-dearu-desumasu \
-  textlint-rule-max-ten \
-  textlint-rule-ja-no-abusage \
-  textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet \
   @textlint-ja/textlint-rule-no-insert-dropping-sa \
-  textlint-rule-ja-unnatural-alphabet \
-  textlint-rule-ja-hiragana-hojodoushi \
+  textlint-filter-rule-comments \
   textlint-rule-ja-hiragana-fukushi \
+  textlint-rule-ja-hiragana-hojodoushi \
+  textlint-rule-ja-no-abusage \
   textlint-rule-ja-no-mixed-period \
+  textlint-rule-ja-space-around-code \
+  textlint-rule-ja-space-between-half-and-full-width \
+  textlint-rule-ja-unnatural-alphabet \
+  textlint-rule-max-ten \
+  textlint-rule-no-double-negative-ja \
   textlint-rule-no-doubled-conjunction \
   textlint-rule-no-doubled-conjunctive-particle-ga \
+  textlint-rule-no-doubled-joshi \
   textlint-rule-no-dropping-the-ra \
-  textlint-rule-no-double-negative-ja \
-  textlint-rule-no-hankaku-kana 
+  textlint-rule-no-hankaku-kana \
+  textlint-rule-no-kangxi-radicals \
+  textlint-rule-no-mix-dearu-desumasu \
+  textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet \
+  textlint-rule-no-nfd \
+  textlint-rule-no-zero-width-spaces \
+  textlint-rule-prefer-tari-tari \
+  textlint-rule-preset-ja-spacing \
+  textlint-rule-preset-japanese \
+  textlint-rule-prh \
+  textlint-rule-spellcheck-tech-word
 ```
 
 ## Vue
