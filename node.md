@@ -60,6 +60,41 @@ dry-run
 % ncu -u
 ```
 
+## cdk + eslint + typescript
+
+```
+% npx cdk init --language typescript
+
+% npm i -D eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin
+% npm i -D eslint prettier eslint-config-prettier
+```
+
+```yaml:.eslint.yaml
+root: true
+env:
+  browser: true
+  es2021: true
+parser: '@typescript-eslint/parser'
+parserOptions:
+  ecmaVersion: 2021
+  project: ./tsconfig.json
+plugins:
+  - '@typescript-eslint'
+extends:
+  - eslint:recommended
+  - plugin:@typescript-eslint/recommended
+  - plugin:@typescript-eslint/recommended-requiring-type-checking
+  - prettier
+  - prettier/@typescript-eslint
+```
+
+## Jest
+
+```
+% npm i -D jest @types/jest ts-jest eslint eslint-plugin-jest
+```
+- [TypeScrip + ESLint + Prettier + Jest のプロジェクト設定にハマる - かもメモ](https://chaika.hatenablog.com/entry/2021/07/10/083000)
+
 ## TypeScript
 
 ```
@@ -67,17 +102,6 @@ dry-run
 % npm up -g typescript
 ```
 
-## [ngryman/cz-emoji: Commitizen adapter formatting commit messages using emojis.](https://github.com/ngryman/cz-emoji)
-
-```
-% npm i -g commitizen cz-emoji
-```
-
-~/.czrc
-
-```
-{ "path": "cz-emoji" }
-```
 
 ## Eslint
 
