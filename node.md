@@ -209,3 +209,24 @@ extends: stylelint-config-standard
 ```
 % npm install -g @vue/cli @vue/cli-service-global 
 ```
+
+## [Intelephense](https://intelephense.com/)
+
+```
+% npm install -g intelephense
+```
+
+```json:coc-settings.json
+{
+    "languageserver": {
+        "intelephense": {
+            "command": "intelephense",
+            "args": ["--stdio"],
+            "filetypes": ["php"],
+            "initializationOptions": {
+                "storagePath": "/tmp/intelephense"
+            }
+        }
+    }
+}
+```
