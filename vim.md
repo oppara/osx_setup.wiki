@@ -25,11 +25,6 @@ or
     % make && make install
 
 
-## [NeoBundle](https://github.com/Shougo/neobundle)
-
-    % mkdir ~/.vim/bundle
-    % cd ~/.vim/bundle/
-    % git clone  https://github.com/Shougo/neobundle.vim.git
 
 
 ## [MacVim](https://code.google.com/p/macvim-kaoriya/)
