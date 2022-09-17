@@ -26,7 +26,6 @@ or
 
 
 
+## vim-plug
 
-## [MacVim](https://code.google.com/p/macvim-kaoriya/)
-
-    % brew cask install oppara/homebrew/macvim-kaoriya
+    % vim +PlugUpgrade +PlugUpdate +PlugClean! +qall
