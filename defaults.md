@@ -9,18 +9,18 @@
 
 ## キーリピート
 
-    % defaults write -g InitialKeyRepeat -int 11 # normal minimum is 15 (225 ms)
-    % defaults write -g KeyRepeat -float 1.3 # normal minimum is 2 (30 ms)
+    % defaults write NSGlobalDomain InitialKeyRepeat -int 14 # normal minimum is 15 (225 ms)
+    % defaults write NSGlobalDomain KeyRepeat -float 1.3 # normal minimum is 2 (30 ms)
 
 現在の速度を表示
 
-    % defaults read -g KeyRepeat
-    % defaults read -g InitialKeyRepeat
+    % defaults read NSGlobalDomain KeyRepeat
+    % defaults read NSGlobalDomain InitialKeyRepeat
 
 速度をデフォルトに戻す
 
-    % defaults delete -g KeyRepeat
-    % defaults delete -g InitialKeyRepeat
+    % defaults delete NSGlobalDomain KeyRepeat
+    % defaults delete NSGlobalDomain InitialKeyRepeat
 
 
 
