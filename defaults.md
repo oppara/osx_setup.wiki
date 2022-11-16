@@ -9,8 +9,8 @@
 
 ## キーリピート
 
-    % defaults write -g InitialKeyRepeat -int 12 # normal minimum is 15 (225 ms)
-    % defaults write -g KeyRepeat -float 1.8 # normal minimum is 2 (30 ms)
+    % defaults write -g InitialKeyRepeat -int 11 # normal minimum is 15 (225 ms)
+    % defaults write -g KeyRepeat -float 1.3 # normal minimum is 2 (30 ms)
 
 現在の速度を表示
 
