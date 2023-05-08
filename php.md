@@ -16,6 +16,7 @@ https://github.com/oppara/osx_setup/blob/master/setup.d/php.sh
 - phpunit/phpunit
 - phpmd/phpmd
 - phpstan/phpstan
+- laravel/pint 
 
 
 
