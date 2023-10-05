@@ -202,7 +202,8 @@ extends: stylelint-config-standard
   textlint-rule-preset-ja-spacing \
   textlint-rule-preset-japanese \
   textlint-rule-prh \
-  textlint-rule-spellcheck-tech-word
+  textlint-rule-spellcheck-tech-word \
+  textlint-rule-aws-service-name
 ```
 
 ## Vue
