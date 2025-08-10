@@ -153,6 +153,11 @@ extends: stylelint-config-standard
 # vim: expandtab ft=yaml
 ```
 
+```
+% export NODE_PATH=$(npm root -g)
+% stylelint hoi.css
+```
+
 ## Other
 
 ```
