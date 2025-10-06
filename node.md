@@ -4,20 +4,20 @@ http://nodejs.org/
 
 install
 
-```
+```shell
 % anyenv install nodenv
 % exec $SHELL -l
 ```
 
 list all available versions
 
-```
+```shell
 % nodenv install -l
 ```
 
 install node
 
-```
+```shell
 % nodenv install 11.15.0
 % nodenv global 11.15.0
 % nodenv rehash
@@ -27,21 +27,27 @@ install node
 
 ## npm
 
-```
+```shell
 % npm i -g npm
 ```
 
 更新
 
-```
+```shell
 % npm up -g
+```
+
+確認
+
+```shell
+% npm list -g
 ```
 
 ## npm-check-updates
 
 `package.json` に書かれている npm のバージョンを、一括で最新に書き変える。
 
-```
+```shell
 % npm i -g npm-check-updates
 % npm up -g npm-check-updates
 

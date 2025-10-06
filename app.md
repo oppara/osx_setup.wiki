@@ -41,7 +41,7 @@
 * [TinkerTool](http://www.bresink.com/osx/TinkerTool.html)
 * [The Unarchiver](http://itunes.apple.com/us/app/the-unarchiver/id425424353?mt=12)
 * [XtraFinder](http://www.trankynam.com/xtrafinder/)
-* [Witch](http://itunes.apple.com/app/witch/id412485838)
+* [Witch](https://manytricks.com/witch/)
 
 
 ## graphic && video
