@@ -11,7 +11,7 @@
 
 Brewfile ファイル作成する。
 
-    % brew bundle dump
+    % brew bundle dump -f
 
 Brewfile ファイルから一括インストールする。
 
