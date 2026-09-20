@@ -31,6 +31,12 @@ install node
 % npm i -g npm
 ```
 
+更新確認
+
+```shell
+% npm outdated -g
+```
+
 更新
 
 ```shell
