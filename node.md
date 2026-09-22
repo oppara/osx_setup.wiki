@@ -220,7 +220,9 @@ extends: stylelint-config-standard
   textlint-rule-preset-japanese \
   textlint-rule-prh \
   textlint-rule-spellcheck-tech-word \
-  textlint-rule-aws-service-name
+  textlint-rule-aws-service-name \
+  textlint-rule-preset-ja-technical-writing \
+  @textlint-ja/textlint-rule-preset-ai-writing
 ```
 
 ## Vue
