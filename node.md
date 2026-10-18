@@ -128,7 +128,8 @@ extends:
     eslint-plugin-jsx-a11y \
     eslint-plugin-vue \
     vue-eslint-parser \
-    @typescript-eslint/parser
+    @typescript-eslint/parser \
+    textlinttextlint-rule-preset-ai-words-ja
 ```
 
 ## Prettier
